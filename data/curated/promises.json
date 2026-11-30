@@ -1,0 +1,1290 @@
+[
+ {
+  "id": "inv23-viviendas-183000",
+  "title": "Habilitar 183.000 viviendas públicas para alquiler asequible",
+  "quote": "vamos a acometer la habilitación de 183.000 viviendas públicas para alquiler asequible que prometimos también hace unos meses.",
+  "made_on": "2023-11-15",
+  "made_at": "Congreso de los Diputados · discurso de investidura",
+  "who": "Pedro Sánchez",
+  "areas": [
+   "social"
+  ],
+  "government": "sanchez-3",
+  "deadline": "term",
+  "source": {
+   "name": "La Moncloa · discurso de investidura (15/11/2023)",
+   "url": "https://www.lamoncloa.gob.es/presidente/intervenciones/Paginas/2023/prsp15112023.aspx"
+  },
+  "status": "not_achieved",
+  "status_reason": "La legislatura termina sin que las 183.000 viviendas se hayan materializado en los términos anunciados. Los últimos decretos de vivienda cayeron en el Congreso en octubre de 2026 y el Gobierno adelantó las elecciones.",
+  "evidence": [
+   {
+    "date": "2026-10-06",
+    "title": "Hoy Aragón: balance de lo que Sánchez prometió y no cumplió",
+    "url": "https://www.hoyaragon.es/espana/balance-pedro-sanchez-promesas-incumplidas/20261006123034148368.html",
+    "source": "Prensa",
+    "strong": true
+   }
+  ],
+  "needs_review": true
+ },
+ {
+  "id": "inv23-jornada-37-5",
+  "title": "Reducir la jornada laboral a 37,5 horas semanales",
+  "quote": "La legislatura, en la que impulsaremos una reducción de la jornada laboral a las 37,5 horas semanales, incorporando incentivos para que las empresas ofrezcan horarios más flexibles y potencien el teletrabajo siempre que sea posible.",
+  "made_on": "2023-11-15",
+  "made_at": "Congreso de los Diputados · discurso de investidura",
+  "who": "Pedro Sánchez",
+  "areas": [
+   "economia",
+   "legislativo"
+  ],
+  "government": "sanchez-3",
+  "deadline": "term",
+  "source": {
+   "name": "La Moncloa · discurso de investidura (15/11/2023)",
+   "url": "https://www.lamoncloa.gob.es/presidente/intervenciones/Paginas/2023/prsp15112023.aspx"
+  },
+  "status": "not_achieved",
+  "status_reason": "El Congreso tumbó el proyecto de ley el 10 de septiembre de 2025 con las enmiendas a la totalidad de PP, Vox y Junts.",
+  "evidence": [
+   {
+    "date": "2025-09-10",
+    "title": "El Salto: El Congreso rechaza la reducción de la jornada laboral",
+    "url": "https://www.elsaltodiario.com/reduccion-jornada/congreso-rechaza-reduccion-jornada-laboral-diaz-promete-volver-intentarlo",
+    "source": "Prensa",
+    "strong": true
+   }
+  ],
+  "needs_review": true
+ },
+ {
+  "id": "inv23-smi-60-por-ley",
+  "title": "Garantizar por ley que el salario mínimo se mantenga en el 60% del sueldo medio",
+  "quote": "la legislatura en la que vamos a garantizar por ley que el salario mínimo interprofesional siga aumentando cada año para mantenerse en el 60% del sueldo medio.",
+  "made_on": "2023-11-15",
+  "made_at": "Congreso de los Diputados · discurso de investidura",
+  "who": "Pedro Sánchez",
+  "areas": [
+   "economia",
+   "legislativo"
+  ],
+  "government": "sanchez-3",
+  "deadline": "term",
+  "source": {
+   "name": "La Moncloa · discurso de investidura (15/11/2023)",
+   "url": "https://www.lamoncloa.gob.es/presidente/intervenciones/Paginas/2023/prsp15112023.aspx"
+  },
+  "status": "partial",
+  "status_reason": "El salario mínimo subió cada año (hasta 1.286 € al mes, aprobado en noviembre de 2026) y se acerca al 60% del sueldo medio, pero esa garantía no llegó a fijarse por ley.",
+  "evidence": [
+   {
+    "date": "2026-11-17",
+    "title": "La Moncloa: El Gobierno eleva el Salario Mínimo Interprofesional hasta los 1.286 euros mensuales",
+    "url": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/171126-rueda-prensa-consejo-ministros.aspx",
+    "source": "La Moncloa",
+    "strong": true
+   },
+   {
+    "date": "2026-10-19",
+    "title": "Vozpópuli: Sánchez ha incumplido el 75% de los compromisos legislativos de su investidura",
+    "url": "https://www.vozpopuli.com/espana/politica/sanchez-ha-incumplido-el-75-de-los-compromisos-legislativos-que-hizo-en-su-discurso-de-investidura.html",
+    "source": "Prensa",
+    "strong": true
+   }
+  ],
+  "needs_review": true
+ },
+ {
+  "id": "inv23-estatuto-trabajadores",
+  "title": "Aprobar un nuevo Estatuto de los Trabajadores",
+  "quote": "les anuncio que esta legislatura será la legislatura del nuevo Estatuto de los Trabajadores",
+  "made_on": "2023-11-15",
+  "made_at": "Congreso de los Diputados · discurso de investidura",
+  "who": "Pedro Sánchez",
+  "areas": [
+   "economia",
+   "legislativo"
+  ],
+  "government": "sanchez-3",
+  "deadline": "term",
+  "source": {
+   "name": "La Moncloa · discurso de investidura (15/11/2023)",
+   "url": "https://www.lamoncloa.gob.es/presidente/intervenciones/Paginas/2023/prsp15112023.aspx"
+  },
+  "status": "not_achieved",
+  "status_reason": "Se negoció sin éxito y no llegó a aprobarse antes del fin de la legislatura.",
+  "evidence": [
+   {
+    "date": "2026-10-19",
+    "title": "Vozpópuli: Sánchez ha incumplido el 75% de los compromisos legislativos de su investidura",
+    "url": "https://www.vozpopuli.com/espana/politica/sanchez-ha-incumplido-el-75-de-los-compromisos-legislativos-que-hizo-en-su-discurso-de-investidura.html",
+    "source": "Prensa",
+    "strong": true
+   }
+  ],
+  "needs_review": true
+ },
+ {
+  "id": "inv23-permiso-20-semanas",
+  "title": "Ampliar el permiso de maternidad y paternidad a 20 semanas",
+  "quote": "vamos a facilitar la conciliación de padres y madres ampliando el permiso de paternidad y maternidad a las 20 semanas.",
+  "made_on": "2023-11-15",
+  "made_at": "Congreso de los Diputados · discurso de investidura",
+  "who": "Pedro Sánchez",
+  "areas": [
+   "social",
+   "legislativo"
+  ],
+  "government": "sanchez-3",
+  "deadline": "term",
+  "source": {
+   "name": "La Moncloa · discurso de investidura (15/11/2023)",
+   "url": "https://www.lamoncloa.gob.es/presidente/intervenciones/Paginas/2023/prsp15112023.aspx"
+  },
+  "status": "partial",
+  "status_reason": "El permiso se amplió a 19 semanas por progenitor, una menos de las prometidas.",
+  "achieved_on": "2025-07-30",
+  "evidence": [
+   {
+    "date": "2025-07-30",
+    "title": "Real Decreto-ley 9/2025, de 29 de julio, por el que se amplía el permiso de nacimiento y cuidado",
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-15741",
+    "source": "BOE",
+    "kind": "Real Decreto-ley",
+    "strong": true
+   },
+   {
+    "date": "2026-08-25",
+    "title": "moncloa.com: Los incumplimientos del pacto PSOE-Sumar",
+    "url": "https://www.moncloa.com/2026/08/25/pacto-psoe-sumar-3-anos-3420158/",
+    "source": "Prensa",
+    "strong": true
+   }
+  ],
+  "needs_review": true
+ },
+ {
+  "id": "inv23-educacion-0-3",
+  "title": "Universalizar la educación de 0 a 3 años, empezando desde los dos años",
+  "quote": "Universalizar también la educación de 0 a 3 años; en este caso, desde los dos años.",
+  "made_on": "2023-11-15",
+  "made_at": "Congreso de los Diputados · discurso de investidura",
+  "who": "Pedro Sánchez",
+  "areas": [
+   "social"
+  ],
+  "government": "sanchez-3",
+  "deadline": "term",
+  "source": {
+   "name": "La Moncloa · discurso de investidura (15/11/2023)",
+   "url": "https://www.lamoncloa.gob.es/presidente/intervenciones/Paginas/2023/prsp15112023.aspx"
+  },
+  "status": "not_achieved",
+  "status_reason": "No llegó a ser universal: hubo avances parciales, pero los fondos se dirigieron sobre todo a familias vulnerables.",
+  "evidence": [
+   {
+    "date": "2026-10-19",
+    "title": "Vozpópuli: Sánchez ha incumplido el 75% de los compromisos legislativos de su investidura",
+    "url": "https://www.vozpopuli.com/espana/politica/sanchez-ha-incumplido-el-75-de-los-compromisos-legislativos-que-hizo-en-su-discurso-de-investidura.html",
+    "source": "Prensa",
+    "strong": true
+   },
+   {
+    "date": "2026-08-25",
+    "title": "moncloa.com: Los incumplimientos del pacto PSOE-Sumar",
+    "url": "https://www.moncloa.com/2026/08/25/pacto-psoe-sumar-3-anos-3420158/",
+    "source": "Prensa",
+    "strong": true
+   }
+  ],
+  "needs_review": true
+ },
+ {
+  "id": "inv23-familias-monoparentales",
+  "title": "Dar a las familias monoparentales con dos hijos la misma protección que a las familias numerosas",
+  "quote": "vamos a darle a las familias monoparentales con dos hijos, encabezadas mayoritariamente por las mujeres, como bien saben ellas, el mismo nivel de protección que disfrutan las familias numerosas.",
+  "made_on": "2023-11-15",
+  "made_at": "Congreso de los Diputados · discurso de investidura",
+  "who": "Pedro Sánchez",
+  "areas": [
+   "social",
+   "legislativo"
+  ],
+  "government": "sanchez-3",
+  "deadline": "term",
+  "source": {
+   "name": "La Moncloa · discurso de investidura (15/11/2023)",
+   "url": "https://www.lamoncloa.gob.es/presidente/intervenciones/Paginas/2023/prsp15112023.aspx"
+  },
+  "status": "not_achieved",
+  "status_reason": "La Ley de Familias, que lo recogía, estuvo en periodo de enmiendas desde 2024 y decayó con la disolución de las Cortes.",
+  "evidence": [
+   {
+    "date": "2026-10-19",
+    "title": "Vozpópuli: Sánchez ha incumplido el 75% de los compromisos legislativos de su investidura",
+    "url": "https://www.vozpopuli.com/espana/politica/sanchez-ha-incumplido-el-75-de-los-compromisos-legislativos-que-hizo-en-su-discurso-de-investidura.html",
+    "source": "Prensa",
+    "strong": true
+   },
+   {
+    "date": "2026-10-06",
+    "title": "Hoy Aragón: balance de lo que Sánchez prometió y no cumplió",
+    "url": "https://www.hoyaragon.es/espana/balance-pedro-sanchez-promesas-incumplidas/20261006123034148368.html",
+    "source": "Prensa",
+    "strong": true
+   }
+  ],
+  "needs_review": true
+ },
+ {
+  "id": "inv23-dependencia-30-dias",
+  "title": "Fijar por ley un máximo de 30 días para recibir prestaciones como la ayuda a la dependencia",
+  "quote": "vamos a fijar por ley un máximo de 30 días para la recepción de prestaciones, como la ayuda a la dependencia.",
+  "made_on": "2023-11-15",
+  "made_at": "Congreso de los Diputados · discurso de investidura",
+  "who": "Pedro Sánchez",
+  "areas": [
+   "social",
+   "legislativo"
+  ],
+  "government": "sanchez-3",
+  "deadline": "term",
+  "source": {
+   "name": "La Moncloa · discurso de investidura (15/11/2023)",
+   "url": "https://www.lamoncloa.gob.es/presidente/intervenciones/Paginas/2023/prsp15112023.aspx"
+  },
+  "status": "partial",
+  "status_reason": "El plazo que se fijó para las ayudas a la dependencia fue de tres meses, no de 30 días.",
+  "evidence": [
+   {
+    "date": "2026-10-19",
+    "title": "Vozpópuli: Sánchez ha incumplido el 75% de los compromisos legislativos de su investidura",
+    "url": "https://www.vozpopuli.com/espana/politica/sanchez-ha-incumplido-el-75-de-los-compromisos-legislativos-que-hizo-en-su-discurso-de-investidura.html",
+    "source": "Prensa",
+    "strong": true
+   }
+  ],
+  "needs_review": true
+ },
+ {
+  "id": "inv23-financiacion-autonomica",
+  "title": "Impulsar un nuevo modelo de financiación autonómica",
+  "quote": "vamos a impulsar un nuevo modelo de financiación autonómica, que garantice los recursos económicos que necesitan las comunidades autónomas",
+  "made_on": "2023-11-15",
+  "made_at": "Congreso de los Diputados · discurso de investidura",
+  "who": "Pedro Sánchez",
+  "areas": [
+   "economia",
+   "instituciones"
+  ],
+  "government": "sanchez-3",
+  "deadline": "term",
+  "source": {
+   "name": "La Moncloa · discurso de investidura (15/11/2023)",
+   "url": "https://www.lamoncloa.gob.es/presidente/intervenciones/Paginas/2023/prsp15112023.aspx"
+  },
+  "status": "not_achieved",
+  "status_reason": "El Consejo de Política Fiscal y Financiera aprobó el modelo el 4 de septiembre de 2026, pero nunca llegó a votarse en el Congreso y decayó con el adelanto electoral.",
+  "evidence": [
+   {
+    "date": "2026-10-06",
+    "title": "Hoy Aragón: balance de lo que Sánchez prometió y no cumplió",
+    "url": "https://www.hoyaragon.es/espana/balance-pedro-sanchez-promesas-incumplidas/20261006123034148368.html",
+    "source": "Prensa",
+    "strong": true
+   },
+   {
+    "date": "2026-10-08",
+    "title": "Euronews: las leyes y promesas del Gobierno de coalición que decaen con la convocatoria",
+    "url": "https://es.euronews.com/2026/10/08/el-otro-29-n-las-leyes-y-promesas-del-gobierno-de-coalicion-que-decaen-con-la-convocatoria",
+    "source": "Prensa",
+    "strong": true
+   }
+  ],
+  "needs_review": true
+ },
+ {
+  "id": "inv23-amnistia",
+  "title": "Conceder una amnistía a las personas encausadas por el procés catalán",
+  "quote": "vamos a conceder una amnistía a las personas encausadas por el procés catalán. Vamos a conceder esa amnistía.",
+  "made_on": "2023-11-15",
+  "made_at": "Congreso de los Diputados · discurso de investidura",
+  "who": "Pedro Sánchez",
+  "areas": [
+   "instituciones",
+   "legislativo"
+  ],
+  "government": "sanchez-3",
+  "source": {
+   "name": "La Moncloa · discurso de investidura (15/11/2023)",
+   "url": "https://www.lamoncloa.gob.es/presidente/intervenciones/Paginas/2023/prsp15112023.aspx"
+  },
+  "status": "achieved",
+  "status_reason": "Publicada en el BOE como Ley Orgánica 1/2024, de 10 de junio.",
+  "achieved_on": "2024-06-11",
+  "evidence": [
+   {
+    "date": "2024-06-11",
+    "title": "Ley Orgánica 1/2024, de 10 de junio, de amnistía para la normalización institucional, política y social en Cataluña",
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-11776",
+    "source": "BOE",
+    "kind": "Ley Orgánica",
+    "strong": true
+   }
+  ],
+  "needs_review": true
+ },
+ {
+  "id": "inv23-articulo-49",
+  "title": "Reformar el artículo 49 de la Constitución sobre las personas con discapacidad",
+  "quote": "a ver si por fin esta legislatura es la legislatura en la que modificamos ese artículo 49 de la Constitución y reconocemos constitucionalmente la dignidad de las personas.",
+  "made_on": "2023-11-15",
+  "made_at": "Congreso de los Diputados · discurso de investidura",
+  "who": "Pedro Sánchez",
+  "areas": [
+   "social",
+   "instituciones",
+   "legislativo"
+  ],
+  "government": "sanchez-3",
+  "source": {
+   "name": "La Moncloa · discurso de investidura (15/11/2023)",
+   "url": "https://www.lamoncloa.gob.es/presidente/intervenciones/Paginas/2023/prsp15112023.aspx"
+  },
+  "status": "achieved",
+  "status_reason": "Reforma constitucional publicada en el BOE el 17 de febrero de 2024.",
+  "achieved_on": "2024-02-17",
+  "evidence": [
+   {
+    "date": "2024-02-17",
+    "title": "Reforma del artículo 49 de la Constitución Española, de 15 de febrero de 2024",
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3099",
+    "source": "BOE",
+    "kind": "Reforma constitucional",
+    "strong": true
+   }
+  ],
+  "needs_review": true
+ },
+ {
+  "id": "inv23-estatuto-pdi",
+  "title": "Aprobar el Estatuto del Personal Docente e Investigador",
+  "quote": "vamos a mejorar las condiciones laborales de nuestros científicos y científicas a través del estatuto del personal docente e investigador.",
+  "made_on": "2023-11-15",
+  "made_at": "Congreso de los Diputados · discurso de investidura",
+  "who": "Pedro Sánchez",
+  "areas": [
+   "social",
+   "legislativo"
+  ],
+  "government": "sanchez-3",
+  "deadline": "term",
+  "source": {
+   "name": "La Moncloa · discurso de investidura (15/11/2023)",
+   "url": "https://www.lamoncloa.gob.es/presidente/intervenciones/Paginas/2023/prsp15112023.aspx"
+  },
+  "status": "not_achieved",
+  "status_reason": "El estatuto no llegó a aprobarse en la legislatura.",
+  "evidence": [
+   {
+    "date": "2026-10-19",
+    "title": "Vozpópuli: Sánchez ha incumplido el 75% de los compromisos legislativos de su investidura",
+    "url": "https://www.vozpopuli.com/espana/politica/sanchez-ha-incumplido-el-75-de-los-compromisos-legislativos-que-hizo-en-su-discurso-de-investidura.html",
+    "source": "Prensa",
+    "strong": true
+   },
+   {
+    "date": "2026-10-06",
+    "title": "Hoy Aragón: balance de lo que Sánchez prometió y no cumplió",
+    "url": "https://www.hoyaragon.es/espana/balance-pedro-sanchez-promesas-incumplidas/20261006123034148368.html",
+    "source": "Prensa",
+    "strong": true
+   }
+  ],
+  "needs_review": true
+ },
+ {
+  "id": "inv23-comision-nacional-energia",
+  "title": "Restablecer la Comisión Nacional de la Energía",
+  "quote": "quiero anunciarles que vamos a restablecer la Comisión Nacional de la Energía suprimida por el Gobierno del Partido Popular",
+  "made_on": "2023-11-15",
+  "made_at": "Congreso de los Diputados · discurso de investidura",
+  "who": "Pedro Sánchez",
+  "areas": [
+   "medioambiente",
+   "instituciones",
+   "legislativo"
+  ],
+  "government": "sanchez-3",
+  "deadline": "term",
+  "source": {
+   "name": "La Moncloa · discurso de investidura (15/11/2023)",
+   "url": "https://www.lamoncloa.gob.es/presidente/intervenciones/Paginas/2023/prsp15112023.aspx"
+  },
+  "status": "not_achieved",
+  "status_reason": "El proyecto de ley acumuló más de 60 prórrogas del plazo de enmiendas y decayó con la disolución de las Cortes.",
+  "evidence": [
+   {
+    "date": "2026-10-19",
+    "title": "Vozpópuli: Sánchez ha incumplido el 75% de los compromisos legislativos de su investidura",
+    "url": "https://www.vozpopuli.com/espana/politica/sanchez-ha-incumplido-el-75-de-los-compromisos-legislativos-que-hizo-en-su-discurso-de-investidura.html",
+    "source": "Prensa",
+    "strong": true
+   }
+  ],
+  "needs_review": true
+ },
+ {
+  "id": "inv23-ley-agricultura-familiar",
+  "title": "Aprobar una ley de agricultura familiar",
+  "quote": "quiero anunciarles que vamos a aprobar una ley de agricultura familiar que va a favorecer este tipo de agricultura",
+  "made_on": "2023-11-15",
+  "made_at": "Congreso de los Diputados · discurso de investidura",
+  "who": "Pedro Sánchez",
+  "areas": [
+   "economia",
+   "legislativo"
+  ],
+  "government": "sanchez-3",
+  "deadline": "term",
+  "source": {
+   "name": "La Moncloa · discurso de investidura (15/11/2023)",
+   "url": "https://www.lamoncloa.gob.es/presidente/intervenciones/Paginas/2023/prsp15112023.aspx"
+  },
+  "status": "not_achieved",
+  "status_reason": "No pasó de la fase de consulta pública previa.",
+  "evidence": [
+   {
+    "date": "2026-10-19",
+    "title": "Vozpópuli: Sánchez ha incumplido el 75% de los compromisos legislativos de su investidura",
+    "url": "https://www.vozpopuli.com/espana/politica/sanchez-ha-incumplido-el-75-de-los-compromisos-legislativos-que-hizo-en-su-discurso-de-investidura.html",
+    "source": "Prensa",
+    "strong": true
+   }
+  ],
+  "needs_review": true
+ },
+ {
+  "id": "pacto23-tipo-minimo-sociedades",
+  "title": "Fijar un tipo mínimo efectivo del 15% en el Impuesto de Sociedades",
+  "quote": "",
+  "made_on": "2023-10-24",
+  "made_at": "Acuerdo de coalición PSOE–Sumar «España avanza»",
+  "who": "PSOE y Sumar (programa del Gobierno de coalición)",
+  "areas": [
+   "economia",
+   "legislativo"
+  ],
+  "government": "sanchez-3",
+  "deadline": "term",
+  "source": {
+   "name": "The Objective · texto completo del acuerdo PSOE–Sumar",
+   "url": "https://theobjective.com/espana/politica/2023-10-24/documento-completo-gobierno-psoe-sumar/"
+  },
+  "status": "achieved",
+  "status_reason": "La Ley 7/2024 estableció un nivel mínimo de tributación del 15% para los grandes grupos.",
+  "achieved_on": "2024-12-21",
+  "evidence": [
+   {
+    "date": "2024-12-21",
+    "title": "Ley 7/2024, de 20 de diciembre, por la que se establecen un Impuesto Complementario para garantizar un nivel mínimo global de imposición…",
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-26694",
+    "source": "BOE",
+    "kind": "Ley",
+    "strong": true
+   },
+   {
+    "date": "2026-10-19",
+    "title": "Vozpópuli: Sánchez ha incumplido el 75% de los compromisos legislativos de su investidura",
+    "url": "https://www.vozpopuli.com/espana/politica/sanchez-ha-incumplido-el-75-de-los-compromisos-legislativos-que-hizo-en-su-discurso-de-investidura.html",
+    "source": "Prensa",
+    "strong": true
+   }
+  ],
+  "needs_review": true
+ },
+ {
+  "id": "pacto23-ley-mordaza",
+  "title": "Reformar la Ley de Seguridad Ciudadana («ley mordaza»)",
+  "quote": "",
+  "made_on": "2023-10-24",
+  "made_at": "Acuerdo de coalición PSOE–Sumar «España avanza»",
+  "who": "PSOE y Sumar (programa del Gobierno de coalición)",
+  "areas": [
+   "instituciones",
+   "legislativo"
+  ],
+  "government": "sanchez-3",
+  "deadline": "term",
+  "source": {
+   "name": "The Objective · texto completo del acuerdo PSOE–Sumar",
+   "url": "https://theobjective.com/espana/politica/2023-10-24/documento-completo-gobierno-psoe-sumar/"
+  },
+  "status": "not_achieved",
+  "status_reason": "La derogación o reforma de la ley no llegó a completarse antes del fin de la legislatura.",
+  "evidence": [
+   {
+    "date": "2026-08-25",
+    "title": "moncloa.com: Los incumplimientos del pacto PSOE-Sumar",
+    "url": "https://www.moncloa.com/2026/08/25/pacto-psoe-sumar-3-anos-3420158/",
+    "source": "Prensa",
+    "strong": true
+   },
+   {
+    "date": "2026-10-08",
+    "title": "Euronews: las leyes y promesas del Gobierno de coalición que decaen con la convocatoria",
+    "url": "https://es.euronews.com/2026/10/08/el-otro-29-n-las-leyes-y-promesas-del-gobierno-de-coalicion-que-decaen-con-la-convocatoria",
+    "source": "Prensa",
+    "strong": true
+   }
+  ],
+  "needs_review": true
+ },
+ {
+  "id": "pacto23-estatuto-becario",
+  "title": "Aprobar el Estatuto del Becario",
+  "quote": "",
+  "made_on": "2023-10-24",
+  "made_at": "Acuerdo de coalición PSOE–Sumar «España avanza»",
+  "who": "PSOE y Sumar (programa del Gobierno de coalición)",
+  "areas": [
+   "economia",
+   "social",
+   "legislativo"
+  ],
+  "government": "sanchez-3",
+  "deadline": "term",
+  "source": {
+   "name": "The Objective · texto completo del acuerdo PSOE–Sumar",
+   "url": "https://theobjective.com/espana/politica/2023-10-24/documento-completo-gobierno-psoe-sumar/"
+  },
+  "status": "not_achieved",
+  "status_reason": "Llegó al Congreso, pero se quedó atascado tras varias prórrogas de enmiendas y decayó con la disolución de las Cortes.",
+  "evidence": [
+   {
+    "date": "2026-10-08",
+    "title": "Euronews: las leyes y promesas del Gobierno de coalición que decaen con la convocatoria",
+    "url": "https://es.euronews.com/2026/10/08/el-otro-29-n-las-leyes-y-promesas-del-gobierno-de-coalicion-que-decaen-con-la-convocatoria",
+    "source": "Prensa",
+    "strong": true
+   }
+  ],
+  "needs_review": true
+ },
+ {
+  "id": "pacto23-tiempos-maximos-espera",
+  "title": "Fijar por ley tiempos máximos de espera en la sanidad pública",
+  "quote": "",
+  "made_on": "2023-10-24",
+  "made_at": "Acuerdo de coalición PSOE–Sumar «España avanza»",
+  "who": "PSOE y Sumar (programa del Gobierno de coalición)",
+  "areas": [
+   "social",
+   "legislativo"
+  ],
+  "government": "sanchez-3",
+  "deadline": "term",
+  "source": {
+   "name": "The Objective · texto completo del acuerdo PSOE–Sumar",
+   "url": "https://theobjective.com/espana/politica/2023-10-24/documento-completo-gobierno-psoe-sumar/"
+  },
+  "status": "not_achieved",
+  "status_reason": "Los plazos máximos (120 días para cirugía, 60 para especialista…) no llegaron a tener texto legal aprobado.",
+  "evidence": [
+   {
+    "date": "2026-10-06",
+    "title": "Hoy Aragón: balance de lo que Sánchez prometió y no cumplió",
+    "url": "https://www.hoyaragon.es/espana/balance-pedro-sanchez-promesas-incumplidas/20261006123034148368.html",
+    "source": "Prensa",
+    "strong": true
+   },
+   {
+    "date": "2026-08-25",
+    "title": "moncloa.com: Los incumplimientos del pacto PSOE-Sumar",
+    "url": "https://www.moncloa.com/2026/08/25/pacto-psoe-sumar-3-anos-3420158/",
+    "source": "Prensa",
+    "strong": true
+   }
+  ],
+  "needs_review": true
+ },
+ {
+  "id": "2024-reconocer-palestina",
+  "title": "Reconocer el Estado de Palestina",
+  "quote": "Por justicia, por coherencia y por la paz, España reconocerá la existencia del Estado de Palestina",
+  "made_on": "2024-05-22",
+  "made_at": "Pleno del Congreso de los Diputados",
+  "who": "Pedro Sánchez",
+  "areas": [
+   "exterior"
+  ],
+  "government": "sanchez-3",
+  "source": {
+   "name": "La Moncloa · comparecencia en el Congreso (22/05/2024)",
+   "url": "https://www.lamoncloa.gob.es/presidente/actividades/Paginas/2024/220524-pedro-sanchez-comparecencia-pleno-congreso.aspx"
+  },
+  "status": "achieved",
+  "status_reason": "El Consejo de Ministros aprobó el reconocimiento el 28 de mayo de 2024.",
+  "achieved_on": "2024-05-28",
+  "evidence": [
+   {
+    "date": "2024-05-28",
+    "title": "La Moncloa: Declaración institucional sobre el reconocimiento del Estado de Palestina",
+    "url": "https://www.lamoncloa.gob.es/presidente/actividades/Paginas/2024/280524-sanchez-declaracion-estado-palestina.aspx",
+    "source": "La Moncloa",
+    "strong": true
+   }
+  ],
+  "needs_review": true
+ },
+ {
+  "id": "pp26-viviendas-1m",
+  "title": "Construir un millón de viviendas, combinando suelo público y privado",
+  "made_on": "2026-11-16",
+  "made_at": "Programa electoral del PP para el 29N",
+  "who": "Partido Popular",
+  "areas": [
+   "social"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "moncloa.com · programa del PP «La reconstrucción nacional» (249 medidas)",
+   "url": "https://www.moncloa.com/2026/11/16/programa-electoral-pp-249-medidas-3468978/"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "pp26-derogar-ley-vivienda",
+  "title": "Derogar la Ley de Vivienda y eliminar las zonas tensionadas y el índice de precios del alquiler",
+  "made_on": "2026-11-16",
+  "made_at": "Programa electoral del PP para el 29N",
+  "who": "Partido Popular",
+  "areas": [
+   "social",
+   "legislativo"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "moncloa.com · programa del PP «La reconstrucción nacional» (249 medidas)",
+   "url": "https://www.moncloa.com/2026/11/16/programa-electoral-pp-249-medidas-3468978/"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "pp26-ley-suelo",
+  "title": "Aprobar una nueva Ley del Suelo que acorte los plazos urbanísticos",
+  "made_on": "2026-11-16",
+  "made_at": "Programa electoral del PP para el 29N",
+  "who": "Partido Popular",
+  "areas": [
+   "social",
+   "legislativo"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "moncloa.com · programa del PP «La reconstrucción nacional» (249 medidas)",
+   "url": "https://www.moncloa.com/2026/11/16/programa-electoral-pp-249-medidas-3468978/"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "pp26-iva-4-primera-vivienda",
+  "title": "Bajar del 10% al 4% el IVA de la primera vivienda para menores de 40 años",
+  "made_on": "2026-11-16",
+  "made_at": "Programa electoral del PP para el 29N",
+  "who": "Partido Popular",
+  "areas": [
+   "social",
+   "economia"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "moncloa.com · programa del PP «La reconstrucción nacional» (249 medidas)",
+   "url": "https://www.moncloa.com/2026/11/16/programa-electoral-pp-249-medidas-3468978/"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "pp26-licencias-3-meses",
+  "title": "Resolver las licencias de obra nueva y rehabilitación en un máximo de tres meses",
+  "made_on": "2026-11-16",
+  "made_at": "Programa electoral del PP para el 29N",
+  "who": "Partido Popular",
+  "areas": [
+   "social",
+   "instituciones"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "moncloa.com · programa del PP «La reconstrucción nacional» (249 medidas)",
+   "url": "https://www.moncloa.com/2026/11/16/programa-electoral-pp-249-medidas-3468978/"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "pp26-auditoria-100-dias",
+  "title": "Auditar todo el gasto público y la Administración en los primeros cien días de Gobierno",
+  "made_on": "2026-11-16",
+  "made_at": "Programa electoral del PP para el 29N",
+  "who": "Partido Popular",
+  "areas": [
+   "instituciones",
+   "economia"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "moncloa.com · programa del PP «La reconstrucción nacional» (249 medidas)",
+   "url": "https://www.moncloa.com/2026/11/16/programa-electoral-pp-249-medidas-3468978/"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "pp26-menos-ministerios",
+  "title": "Reducir el número de ministerios, altos cargos y asesores",
+  "made_on": "2026-11-16",
+  "made_at": "Programa electoral del PP para el 29N",
+  "who": "Partido Popular",
+  "areas": [
+   "instituciones"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "moncloa.com · programa del PP «La reconstrucción nacional» (249 medidas)",
+   "url": "https://www.moncloa.com/2026/11/16/programa-electoral-pp-249-medidas-3468978/"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "pp26-derogar-amnistia",
+  "title": "Derogar la Ley de Amnistía",
+  "made_on": "2026-11-16",
+  "made_at": "Programa electoral del PP para el 29N",
+  "who": "Partido Popular",
+  "areas": [
+   "instituciones",
+   "legislativo"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "moncloa.com · programa del PP «La reconstrucción nacional» (249 medidas)",
+   "url": "https://www.moncloa.com/2026/11/16/programa-electoral-pp-249-medidas-3468978/"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "pp26-indultos-corrupcion",
+  "title": "Impedir por ley los indultos a condenados por corrupción, terrorismo y delitos graves",
+  "made_on": "2026-11-16",
+  "made_at": "Programa electoral del PP para el 29N",
+  "who": "Partido Popular",
+  "areas": [
+   "instituciones",
+   "legislativo"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "moncloa.com · programa del PP «La reconstrucción nacional» (249 medidas)",
+   "url": "https://www.moncloa.com/2026/11/16/programa-electoral-pp-249-medidas-3468978/"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "pp26-irpf-smi-exento",
+  "title": "Dejar exentos del IRPF a quienes cobran el salario mínimo",
+  "made_on": "2026-11-16",
+  "made_at": "Programa electoral del PP para el 29N",
+  "who": "Partido Popular",
+  "areas": [
+   "economia"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "moncloa.com · programa del PP «La reconstrucción nacional» (249 medidas)",
+   "url": "https://www.moncloa.com/2026/11/16/programa-electoral-pp-249-medidas-3468978/"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "pp26-irpf-jovenes",
+  "title": "Rebajar de forma progresiva el IRPF a trabajadores y autónomos de 18 a 35 años durante sus cuatro primeras declaraciones",
+  "made_on": "2026-11-16",
+  "made_at": "Programa electoral del PP para el 29N",
+  "who": "Partido Popular",
+  "areas": [
+   "economia"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "moncloa.com · programa del PP «La reconstrucción nacional» (249 medidas)",
+   "url": "https://www.moncloa.com/2026/11/16/programa-electoral-pp-249-medidas-3468978/"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "pp26-autonomos-cuota-cero",
+  "title": "Que los nuevos autónomos no paguen cuota a la Seguridad Social el primer año",
+  "made_on": "2026-11-16",
+  "made_at": "Programa electoral del PP para el 29N",
+  "who": "Partido Popular",
+  "areas": [
+   "economia"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "moncloa.com · programa del PP «La reconstrucción nacional» (249 medidas)",
+   "url": "https://www.moncloa.com/2026/11/16/programa-electoral-pp-249-medidas-3468978/"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "pp26-autonomos-iva-85000",
+  "title": "Liberar de cobrar y declarar el IVA a los autónomos que facturen menos de 85.000 euros",
+  "made_on": "2026-11-16",
+  "made_at": "Programa electoral del PP para el 29N",
+  "who": "Partido Popular",
+  "areas": [
+   "economia"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "moncloa.com · programa del PP «La reconstrucción nacional» (249 medidas)",
+   "url": "https://www.moncloa.com/2026/11/16/programa-electoral-pp-249-medidas-3468978/"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "pp26-iva-alimentos",
+  "title": "Eliminar temporalmente el IVA de los alimentos básicos mientras dure la crisis de inflación",
+  "made_on": "2026-11-16",
+  "made_at": "Programa electoral del PP para el 29N",
+  "who": "Partido Popular",
+  "areas": [
+   "economia"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "moncloa.com · programa del PP «La reconstrucción nacional» (249 medidas)",
+   "url": "https://www.moncloa.com/2026/11/16/programa-electoral-pp-249-medidas-3468978/"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "pp26-medicos-primaria",
+  "title": "Incorporar al menos 4.500 médicos a la Atención Primaria",
+  "made_on": "2026-11-16",
+  "made_at": "Programa electoral del PP para el 29N",
+  "who": "Partido Popular",
+  "areas": [
+   "social"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "moncloa.com · programa del PP «La reconstrucción nacional» (249 medidas)",
+   "url": "https://www.moncloa.com/2026/11/16/programa-electoral-pp-249-medidas-3468978/"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "pp26-pensiones-ipc",
+  "title": "Revalorizar las pensiones cada año conforme al IPC",
+  "made_on": "2026-11-16",
+  "made_at": "Programa electoral del PP para el 29N",
+  "who": "Partido Popular",
+  "areas": [
+   "social",
+   "economia"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "moncloa.com · programa del PP «La reconstrucción nacional» (249 medidas)",
+   "url": "https://www.moncloa.com/2026/11/16/programa-electoral-pp-249-medidas-3468978/"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "pp26-nucleares",
+  "title": "Mantener las centrales nucleares y eliminar el calendario de cierre de Ascó y Vandellós",
+  "made_on": "2026-11-16",
+  "made_at": "Programa electoral del PP para el 29N",
+  "who": "Partido Popular",
+  "areas": [
+   "medioambiente"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "moncloa.com · programa del PP «La reconstrucción nacional» (249 medidas)",
+   "url": "https://www.moncloa.com/2026/11/16/programa-electoral-pp-249-medidas-3468978/"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "pp26-infraestructuras-300000",
+  "title": "Plan de infraestructuras de 300.000 millones de euros a quince años, con participación privada",
+  "made_on": "2026-11-16",
+  "made_at": "Programa electoral del PP para el 29N",
+  "who": "Partido Popular",
+  "areas": [
+   "infraestructuras",
+   "economia"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "moncloa.com · programa del PP «La reconstrucción nacional» (249 medidas)",
+   "url": "https://www.moncloa.com/2026/11/16/programa-electoral-pp-249-medidas-3468978/"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "pp26-inmigrantes-7-dias",
+  "title": "Identificar en un máximo de siete días a quienes entren de forma irregular",
+  "made_on": "2026-11-16",
+  "made_at": "Programa electoral del PP para el 29N",
+  "who": "Partido Popular",
+  "areas": [
+   "instituciones"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "moncloa.com · programa del PP «La reconstrucción nacional» (249 medidas)",
+   "url": "https://www.moncloa.com/2026/11/16/programa-electoral-pp-249-medidas-3468978/"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "pp26-prohibir-regularizaciones",
+  "title": "Prohibir por ley las regularizaciones masivas de inmigrantes",
+  "made_on": "2026-11-16",
+  "made_at": "Programa electoral del PP para el 29N",
+  "who": "Partido Popular",
+  "areas": [
+   "instituciones",
+   "legislativo"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "moncloa.com · programa del PP «La reconstrucción nacional» (249 medidas)",
+   "url": "https://www.moncloa.com/2026/11/16/programa-electoral-pp-249-medidas-3468978/"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "pp26-sustituir-lomloe",
+  "title": "Sustituir la ley educativa LOMLOE y crear una prueba de acceso a la universidad común en toda España",
+  "made_on": "2026-11-16",
+  "made_at": "Programa electoral del PP para el 29N",
+  "who": "Partido Popular",
+  "areas": [
+   "social",
+   "legislativo"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "moncloa.com · programa del PP «La reconstrucción nacional» (249 medidas)",
+   "url": "https://www.moncloa.com/2026/11/16/programa-electoral-pp-249-medidas-3468978/"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "pp26-sedicion",
+  "title": "Recuperar los delitos de sedición y de convocatoria de referéndum ilegal",
+  "made_on": "2026-11-16",
+  "made_at": "Programa electoral del PP para el 29N",
+  "who": "Partido Popular",
+  "areas": [
+   "instituciones",
+   "legislativo"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "moncloa.com · programa del PP «La reconstrucción nacional» (249 medidas)",
+   "url": "https://www.moncloa.com/2026/11/16/programa-electoral-pp-249-medidas-3468978/"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "vox26-irpf-hijos",
+  "title": "Rebajar el IRPF, con tipos que varíen según el número de hijos",
+  "made_on": "2026-11-15",
+  "made_at": "Programa electoral de Vox para el 29N",
+  "who": "Vox",
+  "areas": [
+   "economia"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "Infobae · las propuestas económicas del programa de Vox",
+   "url": "https://www.infobae.com/espana/2026/11/15/las-7-propuestas-economicas-del-programa-electoral-de-vox-de-derogar-la-reforma-laboral-a-una-rebaja-masiva-de-impuestos-y-recuperar-el-plan-nuclear/"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "vox26-iva-rebaja",
+  "title": "Rebajar el IVA general y reducido, con prioridad para los productos esenciales",
+  "made_on": "2026-11-15",
+  "made_at": "Programa electoral de Vox para el 29N",
+  "who": "Vox",
+  "areas": [
+   "economia"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "Infobae · las propuestas económicas del programa de Vox",
+   "url": "https://www.infobae.com/espana/2026/11/15/las-7-propuestas-economicas-del-programa-electoral-de-vox-de-derogar-la-reforma-laboral-a-una-rebaja-masiva-de-impuestos-y-recuperar-el-plan-nuclear/"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "vox26-sociedades",
+  "title": "Rebajar el Impuesto de Sociedades",
+  "made_on": "2026-11-15",
+  "made_at": "Programa electoral de Vox para el 29N",
+  "who": "Vox",
+  "areas": [
+   "economia"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "Infobae · las propuestas económicas del programa de Vox",
+   "url": "https://www.infobae.com/espana/2026/11/15/las-7-propuestas-economicas-del-programa-electoral-de-vox-de-derogar-la-reforma-laboral-a-una-rebaja-masiva-de-impuestos-y-recuperar-el-plan-nuclear/"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "vox26-autonomos-cuota-cero",
+  "title": "Cuota cero para los autónomos que ingresen menos del salario mínimo",
+  "made_on": "2026-11-15",
+  "made_at": "Programa electoral de Vox para el 29N",
+  "who": "Vox",
+  "areas": [
+   "economia"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "Última Hora · programa de Vox «Es sentido común» (115 medidas)",
+   "url": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/15/2748997/programa-completo-vox-para-elecciones-generales-2026.html"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "vox26-vivienda-iva-0",
+  "title": "IVA del 0% en la compra de la primera vivienda nueva y bonificación total del ITP si es usada",
+  "made_on": "2026-11-15",
+  "made_at": "Programa electoral de Vox para el 29N",
+  "who": "Vox",
+  "areas": [
+   "social",
+   "economia"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "Última Hora · programa de Vox «Es sentido común» (115 medidas)",
+   "url": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/15/2748997/programa-completo-vox-para-elecciones-generales-2026.html"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "vox26-derogar-ley-vivienda-okupas",
+  "title": "Derogar la Ley de Vivienda y desalojar las okupaciones en menos de 24 horas",
+  "made_on": "2026-11-15",
+  "made_at": "Programa electoral de Vox para el 29N",
+  "who": "Vox",
+  "areas": [
+   "social",
+   "legislativo"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "Última Hora · programa de Vox «Es sentido común» (115 medidas)",
+   "url": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/15/2748997/programa-completo-vox-para-elecciones-generales-2026.html"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "vox26-plan-nuclear",
+  "title": "Recuperar el plan nuclear: derogar el calendario de cierre y estudiar nuevas centrales",
+  "made_on": "2026-11-15",
+  "made_at": "Programa electoral de Vox para el 29N",
+  "who": "Vox",
+  "areas": [
+   "medioambiente"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "Infobae · las propuestas económicas del programa de Vox",
+   "url": "https://www.infobae.com/espana/2026/11/15/las-7-propuestas-economicas-del-programa-electoral-de-vox-de-derogar-la-reforma-laboral-a-una-rebaja-masiva-de-impuestos-y-recuperar-el-plan-nuclear/"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "vox26-derogar-reforma-laboral",
+  "title": "Derogar la reforma laboral del Gobierno de Sánchez",
+  "made_on": "2026-11-15",
+  "made_at": "Programa electoral de Vox para el 29N",
+  "who": "Vox",
+  "areas": [
+   "economia",
+   "legislativo"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "Infobae · las propuestas económicas del programa de Vox",
+   "url": "https://www.infobae.com/espana/2026/11/15/las-7-propuestas-economicas-del-programa-electoral-de-vox-de-derogar-la-reforma-laboral-a-una-rebaja-masiva-de-impuestos-y-recuperar-el-plan-nuclear/"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "vox26-tres-por-una",
+  "title": "Derogar tres normas por cada ley nueva que se apruebe",
+  "made_on": "2026-11-15",
+  "made_at": "Programa electoral de Vox para el 29N",
+  "who": "Vox",
+  "areas": [
+   "instituciones",
+   "legislativo"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "Última Hora · programa de Vox «Es sentido común» (115 medidas)",
+   "url": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/15/2748997/programa-completo-vox-para-elecciones-generales-2026.html"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "vox26-imv-espanoles",
+  "title": "Limitar el Ingreso Mínimo Vital a los españoles con menos recursos",
+  "made_on": "2026-11-15",
+  "made_at": "Programa electoral de Vox para el 29N",
+  "who": "Vox",
+  "areas": [
+   "social"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "Última Hora · programa de Vox «Es sentido común» (115 medidas)",
+   "url": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/15/2748997/programa-completo-vox-para-elecciones-generales-2026.html"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "vox26-remesas",
+  "title": "Gravar con un impuesto las remesas enviadas al extranjero",
+  "made_on": "2026-11-15",
+  "made_at": "Programa electoral de Vox para el 29N",
+  "who": "Vox",
+  "areas": [
+   "economia"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "Última Hora · programa de Vox «Es sentido común» (115 medidas)",
+   "url": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/15/2748997/programa-completo-vox-para-elecciones-generales-2026.html"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "vox26-regularizaciones",
+  "title": "Prohibir las regularizaciones masivas de inmigrantes",
+  "made_on": "2026-11-15",
+  "made_at": "Programa electoral de Vox para el 29N",
+  "who": "Vox",
+  "areas": [
+   "instituciones",
+   "legislativo"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "Última Hora · programa de Vox «Es sentido común» (115 medidas)",
+   "url": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/15/2748997/programa-completo-vox-para-elecciones-generales-2026.html"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "vox26-lomloe-evau",
+  "title": "Derogar la LOMLOE, crear una EVAU única y recuperar las reválidas",
+  "made_on": "2026-11-15",
+  "made_at": "Programa electoral de Vox para el 29N",
+  "who": "Vox",
+  "areas": [
+   "social",
+   "legislativo"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "Última Hora · programa de Vox «Es sentido común» (115 medidas)",
+   "url": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/15/2748997/programa-completo-vox-para-elecciones-generales-2026.html"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "vox26-responsabilidad-penal",
+  "title": "Rebajar la edad de responsabilidad penal",
+  "made_on": "2026-11-15",
+  "made_at": "Programa electoral de Vox para el 29N",
+  "who": "Vox",
+  "areas": [
+   "instituciones",
+   "legislativo"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "Última Hora · programa de Vox «Es sentido común» (115 medidas)",
+   "url": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/15/2748997/programa-completo-vox-para-elecciones-generales-2026.html"
+  },
+  "needs_review": true
+ },
+ {
+  "id": "vox26-sedicion",
+  "title": "Recuperar el delito de sedición",
+  "made_on": "2026-11-15",
+  "made_at": "Programa electoral de Vox para el 29N",
+  "who": "Vox",
+  "areas": [
+   "instituciones",
+   "legislativo"
+  ],
+  "government": "pp-vox",
+  "deadline": "term",
+  "source": {
+   "name": "Última Hora · programa de Vox «Es sentido común» (115 medidas)",
+   "url": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/15/2748997/programa-completo-vox-para-elecciones-generales-2026.html"
+  },
+  "needs_review": true
+ }
+]

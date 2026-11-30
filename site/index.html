@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dicho vs. Hecho · ¿Cumple el Gobierno lo que promete?</title>
+<meta name="description" content="Compara lo que promete el Gobierno de España con lo que de verdad cumple, con pruebas oficiales.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="brand">Dicho <span>vs.</span> Hecho</p>
+    <h1>¿Cumple el Gobierno lo que promete?</h1>
+    <p class="lede">Recogemos las promesas públicas del Gobierno de España y las comparamos con lo que se publica en el Boletín Oficial del Estado (BOE). Cada estado enlaza a su prueba.</p>
+    <p class="updated" id="updated"></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <nav class="govs" id="govs" aria-label="Elegir Gobierno"></nav>
+
+  <section class="summary" id="summary" aria-live="polite"></section>
+
+  <section class="economy" id="economy" aria-labelledby="eco-title">
+    <div class="eco-head">
+      <h2 id="eco-title">La economía: al llegar y ahora</h2>
+      <p id="eco-sub"></p>
+    </div>
+    <div class="eco-grid" id="eco-grid"></div>
+    <p class="eco-note">Cada dato indica su periodo y su fuente oficial. La evolución de la economía no depende solo del Gobierno: también influyen la economía mundial, Europa, las comunidades autónomas y las empresas.</p>
+  </section>
+
+  <section class="charts">
+    <figure class="card chart" id="by-area">
+      <figcaption><h2>Por tema</h2><p>Promesas según su estado, en cada área.</p></figcaption>
+      <div class="plot"></div>
+      <details><summary>Ver como tabla</summary><div class="table"></div></details>
+    </figure>
+    <figure class="card chart" id="over-time">
+      <figcaption><h2>A lo largo del tiempo</h2><p>Promesas hechas y cumplidas, acumuladas por mes.</p></figcaption>
+      <div class="plot"></div>
+      <details><summary>Ver como tabla</summary><div class="table"></div></details>
+    </figure>
+  </section>
+
+  <section class="list">
+    <h2>Todas las promesas</h2>
+    <div class="filters">
+      <label>Tema <select id="f-area"><option value="">Todos</option></select></label>
+      <label>Estado <select id="f-status"><option value="">Todos</option></select></label>
+      <label class="grow">Buscar <input id="f-q" type="search" placeholder="vivienda, pensiones, ley…"></label>
+    </div>
+    <p class="count" id="count"></p>
+    <ol class="promises" id="promises"></ol>
+    <button class="more" id="more" hidden>Mostrar más</button>
+  </section>
+
+  <section class="how card" id="como-funciona">
+    <h2>Cómo funciona</h2>
+    <ol>
+      <li><strong>Promesas.</strong> Cada pocas horas leemos las notas de prensa y discursos de La Moncloa y las referencias del Consejo de Ministros. Guardamos dos tipos de promesa: las <em>leyes</em> que el Gobierno aprueba como anteproyecto o proyecto (se compromete a sacarlas adelante) y los <em>anuncios</em> de acciones futuras («aprobaremos», «el Gobierno destinará…»).</li>
+      <li><strong>Tema y fecha.</strong> Cada promesa se etiqueta por tema y guarda cuándo, dónde y quién la hizo, con enlace a la fuente original.</li>
+      <li><strong>Resultado.</strong> Buscamos en el BOE la ley o el decreto que la cumple.
+        <span class="st st-achieved"><i aria-hidden="true">✓</i>Cumplida</span> si se ha publicado;
+        <span class="st st-partial"><i aria-hidden="true">◑</i>Parcial</span> si se cumplió solo en parte (por ejemplo, 19 semanas de permiso en vez de 20);
+        <span class="st st-in_progress"><i aria-hidden="true">◔</i>En curso</span> si todavía no;
+        <span class="st st-not_achieved"><i aria-hidden="true">✕</i>No cumplida</span> si el Gobierno terminó su mandato o venció el plazo anunciado sin pruebas.</li>
+      <li><strong>Promesas destacadas.</strong> Además, añadimos a mano las promesas más comentadas (discurso de investidura, acuerdo de coalición), citando el texto original y las noticias o normas que muestran qué pasó.</li>
+      <li><strong>Revisión.</strong> La detección es automática y puede equivocarse. <em>«Estado automático»</em>: lo asignó el sistema. <em>«Con fuentes · sin revisar»</em>: se basa en las fuentes enlazadas, pero aún no lo ha validado un editor. <em>«Revisada»</em>: comprobada por una persona.</li>
+    </ol>
+    <p class="coverage" id="coverage"></p>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>Fuentes: <a href="https://www.lamoncloa.gob.es">La Moncloa</a> y <a href="https://www.boe.es/datosabiertos/">datos abiertos del BOE</a>. Datos económicos: <a href="https://www.ine.es">INE</a> y <a href="https://ec.europa.eu/eurostat">Eurostat</a>. Proyecto independiente, sin afiliación con el Gobierno de España ni con ningún partido.</p>
+  <p>¿Has visto un error o falta una promesa? <a href="https://github.com/markyy8/PoliTruths/issues">Avísanos</a> · <a href="https://github.com/markyy8/PoliTruths">Código y datos abiertos</a></p>
+</footer>
+
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
