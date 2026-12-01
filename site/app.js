@@ -45,7 +45,9 @@
   // ---- government selector ------------------------------------------------
   function renderGovs() {
     const nav = $("#govs");
-    const govs = [...DATA.governments].reverse();
+    // Hide past governments that have no promises recorded yet.
+    const govs = [...DATA.governments].reverse()
+      .filter((g) => g.projected || !g.end || DATA.promises.some((p) => p.government === g.id));
     const btn = (id, label, n) =>
       `<button type="button" data-gov="${id}" aria-pressed="${state.gov === id}">${esc(label)}<small>${n}</small></button>`;
     nav.innerHTML = govs
