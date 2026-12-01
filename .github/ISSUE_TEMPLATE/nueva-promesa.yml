@@ -1,0 +1,42 @@
+name: Nueva promesa
+description: Propón una promesa que falta, de este Gobierno, de uno anterior o del próximo.
+title: "[Promesa] "
+labels: ["nueva promesa"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Solo se añaden promesas con una fuente verificable: discurso, programa electoral, acuerdo de gobierno, rueda de prensa o noticia que la cite.
+  - type: textarea
+    id: promesa
+    attributes:
+      label: La promesa
+      description: Si puedes, cita las palabras exactas.
+    validations:
+      required: true
+  - type: input
+    id: quien
+    attributes:
+      label: ¿Quién la hizo y dónde?
+      placeholder: "Pedro Sánchez, debate de investidura en el Congreso"
+    validations:
+      required: true
+  - type: input
+    id: fecha
+    attributes:
+      label: Fecha
+      placeholder: "2023-11-15"
+    validations:
+      required: true
+  - type: input
+    id: fuente
+    attributes:
+      label: Enlace a la fuente
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: resultado
+    attributes:
+      label: ¿Qué pasó después? (opcional)
+      description: Si sabes si se cumplió, añade el enlace (por ejemplo, la norma en el BOE).
