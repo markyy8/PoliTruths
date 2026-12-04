@@ -45,6 +45,19 @@ away.
 | Matching | `pipeline/match.py` | A later BOE law matching a bill marks it *achieved*; a government leaving office or a passed deadline marks it *not achieved*. |
 | Site | `site/` | Plain HTML/CSS/JS, hand-made SVG charts, light and dark mode, no build step. |
 | Schedule | `.github/workflows/update.yml` | Collect → test → commit data → deploy. Running cost: 0 €. |
+| Trigger | `scheduler/` | A Cloudflare Worker whose Cron Trigger starts the workflow every 3 hours, because GitHub's own cron often skips runs. Free plan. |
+
+### Setting up the scheduler
+
+```sh
+cd scheduler
+npx wrangler login
+npx wrangler secret put GITHUB_TOKEN   # fine-grained token: this repo only, "Actions: Read and write"
+npx wrangler deploy
+```
+
+The workflow keeps its own `schedule:` as a backup; a concurrency group stops
+two runs from overlapping.
 
 ## Design decisions
 
