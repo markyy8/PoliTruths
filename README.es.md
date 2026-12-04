@@ -6,9 +6,9 @@
 públicas del Gobierno, las compara con lo que de verdad se publica en el Boletín
 Oficial del Estado (BOE) y muestra el resultado, con la prueba a un clic.
 
-**Web → https://markyy8.github.io/PoliTruths/**
+**Web → https://dichovshecho.markyy.dev/**
 
-[![Captura de la web](docs/screenshot.jpg)](https://markyy8.github.io/PoliTruths/)
+[![Captura de la web](docs/screenshot.jpg)](https://dichovshecho.markyy.dev/)
 
 ## Qué hace
 
@@ -65,7 +65,7 @@ que revisa cada cambio antes de publicarlo.
 
 - **Código:** [MIT](LICENSE) © Marc Carrillos Estévez
 - **Datos:** [CC BY 4.0](data/LICENSE.md). Puedes reutilizarlos citando:
-  *Dicho vs. Hecho — Marc Carrillos Estévez, https://markyy8.github.io/PoliTruths/*
+  *Dicho vs. Hecho — Marc Carrillos Estévez, https://dichovshecho.markyy.dev/*
 
 Hecho con ayuda de herramientas de programación con IA (Claude Code); la idea, las
 fuentes y los criterios editoriales son del autor. Proyecto independiente, sin

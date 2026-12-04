@@ -7,9 +7,9 @@ Government's public promises, checks them against what is actually published in
 Spain's Official Gazette (BOE) and shows the result, with the evidence one click
 away.
 
-**Live site → https://markyy8.github.io/PoliTruths/**
+**Live site → https://dichovshecho.markyy.dev/**
 
-[![Screenshot of the site](docs/screenshot.jpg)](https://markyy8.github.io/PoliTruths/)
+[![Screenshot of the site](docs/screenshot.jpg)](https://dichovshecho.markyy.dev/)
 
 ## What it does
 
@@ -104,7 +104,7 @@ who reviews every change before it goes live.
 
 - **Code:** [MIT](LICENSE) © Marc Carrillos Estévez
 - **Data:** [CC BY 4.0](data/LICENSE.md). Free to reuse with credit:
-  *Dicho vs. Hecho — Marc Carrillos Estévez, https://markyy8.github.io/PoliTruths/*
+  *Dicho vs. Hecho — Marc Carrillos Estévez, https://dichovshecho.markyy.dev/*
 
 Built with the help of AI coding tools (Claude Code); the idea, sources and
 editorial choices are the author's. Independent project, not affiliated with the
