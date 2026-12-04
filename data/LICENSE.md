@@ -10,7 +10,7 @@ Puedes copiarlos, compartirlos y adaptarlos, también con fines comerciales, sie
 
 **How to cite / Cómo citar**
 
-> Dicho vs. Hecho — Marc Carrillos Estévez, https://markyy8.github.io/PoliTruths/ (CC BY 4.0)
+> Dicho vs. Hecho — Marc Carrillos Estévez, https://dichovshecho.markyy.dev/ (CC BY 4.0)
 
 **Third-party sources / Fuentes de terceros.** Raw material in `data/raw/` comes from official
 sources (La Moncloa, BOE, INE, Eurostat) and remains subject to their own terms of reuse.
