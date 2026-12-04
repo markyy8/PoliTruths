@@ -1,0 +1,14 @@
+name = "dichovshecho-scheduler"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# No public URL: this Worker only runs on its schedule.
+workers_dev = false
+preview_urls = false
+
+[triggers]
+# Every 3 hours, at minute 17 (UTC).
+crons = ["17 */3 * * *"]
+
+[observability]
+enabled = true

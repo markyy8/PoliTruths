@@ -28,7 +28,7 @@ Oficial del Estado (BOE) y muestra el resultado, con la prueba a un clic.
 
 ## Cómo funciona
 
-1. Cada 3 horas, GitHub Actions lee La Moncloa, el BOE, el INE y Eurostat.
+1. Cada 3 horas, un Worker de Cloudflare (`scheduler/`) lanza GitHub Actions, que lee La Moncloa, el BOE, el INE y Eurostat.
 2. Detecta dos tipos de promesa: **leyes** que el Gobierno aprueba como anteproyecto
    o proyecto, y **anuncios** de acciones futuras («aprobaremos…», «vamos a construir…»).
 3. Busca en el BOE la ley o el decreto que la cumple. Si el Gobierno termina su
