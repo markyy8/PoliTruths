@@ -11,25 +11,29 @@ USER_AGENT = "SaidVsDone/0.1 (open-source promise tracker; +https://github.com/m
 
 COUNTRY = {"code": "ES", "name": "España"}
 
-# Spanish governments since 2008. `end: None` marks the government in office.
+# Spanish governments since 2000. `end: None` marks the government in office.
 # Edit this list when a new government is formed.
 GOVERNMENTS = [
-    {"id": "zapatero-2", "name": "Zapatero II", "president": "José Luis Rodríguez Zapatero",
+    {"id": "aznar-2", "name": "Aznar II", "president": "José María Aznar", "party": "PP",
+     "start": "2000-04-26", "end": "2004-04-17"},
+    {"id": "zapatero-1", "name": "Zapatero I", "president": "José Luis Rodríguez Zapatero", "party": "PSOE",
+     "start": "2004-04-17", "end": "2008-04-14"},
+    {"id": "zapatero-2", "name": "Zapatero II", "president": "José Luis Rodríguez Zapatero", "party": "PSOE",
      "start": "2008-04-14", "end": "2011-12-21"},
-    {"id": "rajoy-1", "name": "Rajoy I", "president": "Mariano Rajoy",
+    {"id": "rajoy-1", "name": "Rajoy I", "president": "Mariano Rajoy", "party": "PP",
      "start": "2011-12-21", "end": "2016-11-04"},
-    {"id": "rajoy-2", "name": "Rajoy II", "president": "Mariano Rajoy",
+    {"id": "rajoy-2", "name": "Rajoy II", "president": "Mariano Rajoy", "party": "PP",
      "start": "2016-11-04", "end": "2018-06-07"},
-    {"id": "sanchez-1", "name": "Sánchez I", "president": "Pedro Sánchez",
+    {"id": "sanchez-1", "name": "Sánchez I", "president": "Pedro Sánchez", "party": "PSOE",
      "start": "2018-06-07", "end": "2020-01-13"},
-    {"id": "sanchez-2", "name": "Sánchez II", "president": "Pedro Sánchez",
+    {"id": "sanchez-2", "name": "Sánchez II", "president": "Pedro Sánchez", "party": "PSOE–UP",
      "start": "2020-01-13", "end": "2023-11-21"},
-    {"id": "sanchez-3", "name": "Sánchez III", "president": "Pedro Sánchez",
+    {"id": "sanchez-3", "name": "Sánchez III", "president": "Pedro Sánchez", "party": "PSOE–Sumar",
      "start": "2023-11-21", "end": None},
     # Not in office yet: PP and Vox won a joint majority on 29 Nov 2026 (provisional
     # count) but no investiture or pact has happened. When the new government is
     # sworn in: set sanchez-3's "end", this entry's "start", and drop "projected".
-    {"id": "pp-vox", "name": "PP–Vox", "president": "Alberto Núñez Feijóo (candidato)",
+    {"id": "pp-vox", "name": "PP–Vox", "president": "Alberto Núñez Feijóo (candidato)", "party": "PP–Vox",
      "start": None, "end": None, "projected": True,
      "note": "Tras las elecciones del 29 de noviembre de 2026, PP (132 escaños) y Vox (52) suman mayoría absoluta según el escrutinio provisional. Aún no hay investidura ni acuerdo de gobierno: estas son las promesas de sus programas electorales."},
 ]
@@ -53,13 +57,28 @@ BOE_SUMARIO = "https://www.boe.es/datosabiertos/api/boe/sumario/{date}"
 # "legislativo" is added as a second tag whenever the promise is a law.
 AREAS = {
     "social": {
-        "label": "Social",
+        "label": "Social y vivienda",
         "keywords": [
-            "vivienda", "alquiler", "sanidad", "sanitari", "salud", "educaci", "beca", "pension",
-            "igualdad", "dependencia", "permiso", "familia", "infancia", "menor", "discapacidad",
-            "violencia de género", "mujer", "jóvenes", "juventud", "cuidados", "ingreso mínimo",
-            "pobreza", "universidad", "escuela", "aborto", "embarazo", "paliativ", "eutanasia",
-            "lgtbi", "migra", "asilo", "consum", "cultura", "deporte",
+            "vivienda", "alquiler", "pension", "igualdad", "dependencia", "permiso",
+            "familia", "infancia", "menor", "discapacidad", "violencia de género",
+            "mujer", "jóvenes", "juventud", "cuidados", "ingreso mínimo",
+            "pobreza", "aborto", "embarazo", "lgtbi", "migra", "asilo", "consum",
+            "cultura", "deporte", "matrimonio",
+        ],
+    },
+    "sanidad": {
+        "label": "Sanidad",
+        "keywords": [
+            "sanidad", "sanitari", "salud", "hospital", "atención primaria",
+            "médic", "farmaci", "listas de espera", "eutanasia", "paliativ",
+            "salud mental",
+        ],
+    },
+    "educacion": {
+        "label": "Educación y ciencia",
+        "keywords": [
+            "educaci", "universidad", "beca", "escuela", "docente", "investigador",
+            "ciencia", "i+d", "formación profesional",
         ],
     },
     "economia": {
@@ -76,7 +95,7 @@ AREAS = {
         "keywords": [
             "clima", "climátic", "energ", "renovable", "emisiones", "agua", "hídric", "sequía",
             "incendio", "forestal", "biodiversidad", "residuo", "contaminación", "transición ecológica",
-            "eléctric", "nuclear", "litoral", "costa",
+            "eléctric", "nuclear", "litoral", "costa", "hidrológic",
         ],
     },
     "infraestructuras": {
@@ -91,14 +110,21 @@ AREAS = {
         "keywords": [
             "justicia", "judicial", "tribunal", "constitución", "transparencia", "corrupción",
             "administración pública", "funcionari", "empleado público", "elecciones", "electoral",
-            "seguridad", "policía", "guardia civil", "defensa", "memoria democrática", "libertad religiosa",
+            "memoria democrática", "libertad religiosa", "senado", "partidos", "amnistía",
+        ],
+    },
+    "seguridad": {
+        "label": "Seguridad y defensa",
+        "keywords": [
+            "defensa", "fuerzas armadas", "ejército", "policía", "guardia civil",
+            "frontera", "seguridad ciudadana", "ciberseguridad", "interior", "mili", "servicio militar",
         ],
     },
     "exterior": {
         "label": "Política exterior",
         "keywords": [
             "unión europea", "otan", "internacional", "cooperación", "embajada", "exterior",
-            "bilateral", "cumbre", "naciones unidas", "onu", "palestina", "ucrania", "iberoamerica",
+            "bilateral", "cumbre", "naciones unidas", "onu", "palestina", "ucrania", "iberoamerica", "irak",
         ],
     },
     "legislativo": {"label": "Legislativo", "keywords": []},

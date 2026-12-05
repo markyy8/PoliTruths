@@ -159,6 +159,10 @@ def build():
         "promises": promises,
     }
     save_json(C.SITE_DATA / "data.json", data, compact=True)
+    for extra in ("history.json", "chronicle.json"):
+        src = C.CURATED / extra
+        if src.exists():
+            save_json(C.SITE_DATA / extra, load_json(src, {}), compact=True)
     counts = {s: sum(p["status"] == s for p in promises) for s in C.STATUSES}
     print(f"Built {len(promises)} promises: {counts}")
 

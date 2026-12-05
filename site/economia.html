@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Economía 2000–2026 · Dicho vs. Hecho</title>
+<meta name="description" content="Evolución económica de España entre 2000 y 2026 por gobierno: paro, PIB, inflación, salario mínimo, vivienda, deuda, déficit y prima de riesgo.">
+<meta name="theme-color" content="#F4F0E6">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="styles.css">
+<script>
+  (function () {
+    var t = null; try { t = localStorage.getItem("edition"); } catch (e) {}
+    if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "night" : "day";
+    document.documentElement.dataset.theme = t;
+  })();
+</script>
+</head>
+<body>
+<div id="chrome-top"></div>
+<nav class="govs wrap" id="govs" aria-label="Elegir Gobierno"></nav>
+
+<main class="wrap">
+  <section style="margin-top:22px">
+    <p class="kicker">Indicadores oficiales · INE, Eurostat y BOE</p>
+    <h1 style="font-size:clamp(1.85rem,3vw,2.65rem)">La economía de legislatura en legislatura</h1>
+    <p class="sub">Nueve indicadores macroeconómicos desde 2000–2005 hasta hoy. Cifras neutras con su fuente: la economía depende también del contexto europeo y global.</p>
+  </section>
+
+  <section class="chart-wide" aria-labelledby="exp-title">
+    <div class="section-head" style="border-top:0;box-shadow:none;padding-top:0">
+      <div>
+        <p class="label">Explorador histórico (2000–2026)</p>
+        <h2 id="exp-title">Tasa de paro por mandato</h2>
+      </div>
+      <div class="seg-row" id="ind-pills" role="group" aria-label="Elegir indicador"></div>
+    </div>
+    <div class="charts" style="border-top:0;padding-top:0;margin-top:6px">
+      <figure class="chart" id="explorer-line">
+        <div class="plot"></div>
+        <p class="annot" id="exp-annot"></p>
+      </figure>
+      <figure class="chart paired-right" id="explorer-delta">
+        <figcaption><p class="label">Variación neta en cada mandato</p><h2 style="font-size:1.22rem">Cómo cambió desde la toma de posesión</h2></figcaption>
+        <div class="plot" style="margin-top:8px"></div>
+        <p class="annot">Diferencia entre el último dato previo a la investidura y el último antes del relevo.</p>
+      </figure>
+    </div>
+  </section>
+
+  <section class="chart-wide" aria-labelledby="eco-title">
+    <p class="label" id="eco-kicker">Mandato seleccionado</p>
+    <h2 id="eco-title" class="section-title" style="border-top:0;box-shadow:none;padding-top:4px;margin-bottom:4px">Al llegar y ahora</h2>
+    <p class="sub" id="eco-sub"></p>
+    <div class="dumbbells" id="eco-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0 32px"></div>
+  </section>
+
+  <section class="multiples" aria-labelledby="mult-title">
+    <div class="section-head">
+      <div>
+        <p class="label">Hemeroteca económica</p>
+        <h2 class="section-title" id="mult-title" style="margin:0">Nueve indicadores al detalle</h2>
+      </div>
+      <div class="seg-row" style="margin:0">
+        <button type="button" class="seg-btn" id="range-term" aria-pressed="true">Ventana del mandato</button>
+        <button type="button" class="seg-btn" id="range-full" aria-pressed="false">Serie histórica completa</button>
+      </div>
+    </div>
+    <p class="sub" id="mult-sub"></p>
+    <div class="mult-grid" id="mult-grid"></div>
+  </section>
+</main>
+
+<div id="chrome-footer"></div>
+<script src="js/core.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/page-economy.js"></script>
+</body>
+</html>

@@ -142,7 +142,7 @@ def pledges_from_feeds(items):
 
 
 def _pledge(it, sentence, quote):
-    title = sentence.strip().strip('"“”«»').rstrip(".")
+    title = re.sub(r"\s+([,.;:!?])", r"\1", " ".join(sentence.split())).strip('"“”«»').rstrip(".")
     if len(title) > 240:
         title = title[:237].rsplit(" ", 1)[0] + "…"
     return {
