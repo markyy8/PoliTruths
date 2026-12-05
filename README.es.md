@@ -67,7 +67,8 @@ que revisa cada cambio antes de publicarlo.
 - **Datos:** [CC BY 4.0](data/LICENSE.md). Puedes reutilizarlos citando:
   *Dicho vs. Hecho — Marc Carrillos Estévez, https://dichovshecho.markyy.dev/*
 
-Hecho con ayuda de herramientas de programación con IA (Claude Code); la idea, las
+Hecho con ayuda de herramientas de IA (Claude Code para el código; Gemini para los grabados y
+la guía de diseño); la idea, las
 fuentes y los criterios editoriales son del autor. Proyecto independiente, sin
 afiliación con el Gobierno de España ni con ningún partido.
 
