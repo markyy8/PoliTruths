@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crónica y Contexto · Dicho vs. Hecho</title>
+<meta name="description" content="Suplemento editorial con el contexto de las últimas promesas registradas: qué se prometió, qué ocurrió antes y qué implica.">
+<meta name="theme-color" content="#F4F0E6">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="styles.css">
+<script>
+  (function () {
+    var t = null; try { t = localStorage.getItem("edition"); } catch (e) {}
+    if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "night" : "day";
+    document.documentElement.dataset.theme = t;
+  })();
+</script>
+</head>
+<body>
+<div id="chrome-top"></div>
+
+<main class="wrap">
+  <section style="margin-top:22px">
+    <p class="kicker">Suplemento dominical · Últimas promesas en contexto</p>
+    <h1 style="font-size:clamp(1.85rem,3vw,2.65rem)">Qué se prometió, cómo llegamos aquí y qué implica</h1>
+    <p class="sub">Lectura rápida en bloques breves de las promesas más recientes registradas por el sistema automático y los programas del 29-N.</p>
+  </section>
+
+  <section class="chronicle-layout">
+    <div class="dispatches" id="dispatches"></div>
+    <aside class="wire">
+      <p class="label">Radar automático (cada 3h)</p>
+      <h2>Últimas promesas detectadas</h2>
+      <ol id="auto-radar"></ol>
+      <div class="pull-quote" style="margin-top:18px">
+        Las detecciones automáticas de La Moncloa se etiquetan «En curso» hasta que el BOE publica la norma o vence el mandato.
+      </div>
+      <p style="margin-top:10px"><a class="section-link" href="promesas.html">Ir al archivo completo →</a></p>
+    </aside>
+  </section>
+</main>
+
+<div id="chrome-footer"></div>
+<script src="js/core.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/page-chronicle.js"></script>
+</body>
+</html>

@@ -121,6 +121,37 @@ class Tests(unittest.TestCase):
     def test_curated_without_source_is_rejected(self):
         self.assertEqual(build_promises({}, {}, [{"id": "x", "title": "t", "made_on": "2020-01-01", "source": {}}]), [])
 
+    def test_new_areas_and_clean_punctuation(self):
+        self.assertIn("sanidad", classify("Ampliar la plantilla de atención primaria y hospitales"))
+        self.assertIn("educacion", classify("Universalizar becas universitarias y escuelas"))
+        self.assertIn("seguridad", classify("Reforzar las Fuerzas Armadas y la Guardia Civil"))
+        items = {"p": feed_item("Sánchez anuncia", body="Acordamos con los sindicatos , que vamos a subir las pensiones.")}
+        titles = [p["title"] for p in pledges_from_feeds(items)]
+        self.assertEqual(len(titles), 1)
+        self.assertNotIn(" ,", titles[0])
+
+    def test_curated_datasets_integrity(self):
+        import json
+        root = Path(__file__).resolve().parent.parent
+        promises = json.loads((root / "data" / "curated" / "promises.json").read_text(encoding="utf-8"))
+        govs = {p["government"] for p in promises}
+        for expected in ("aznar-2", "zapatero-1", "zapatero-2", "rajoy-1", "rajoy-2", "sanchez-1", "sanchez-2", "sanchez-3", "pp-vox"):
+            self.assertIn(expected, govs)
+
+        hist = json.loads((root / "data" / "curated" / "history.json").read_text(encoding="utf-8"))
+        self.assertGreaterEqual(len(hist["elections"]), 10)
+        for el in hist["elections"]:
+            self.assertEqual(sum(p["seats"] for p in el["parties"]), 350, el["id"])
+        years = [c["year"] for c in hist["cpi"]["series"]]
+        self.assertEqual(years, sorted(years))
+        for jc in hist["judicial_cases"]:
+            self.assertTrue(jc.get("status") and jc.get("source_url"))
+
+        chron = json.loads((root / "data" / "curated" / "chronicle.json").read_text(encoding="utf-8"))
+        self.assertGreaterEqual(len(chron["dispatches"]), 4)
+        for d in chron["dispatches"]:
+            self.assertTrue(d.get("title") and d.get("how_we_got_here") and d.get("what_it_means") and d.get("sources"))
+
 
 if __name__ == "__main__":
     unittest.main()

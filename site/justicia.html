@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Justicia y Corrupción (2000–2026) · Dicho vs. Hecho</title>
+<meta name="description" content="Macrocausas judiciales de corrupción en España desde 2000, sentencias firmes, condenados e índice de percepción de la corrupción.">
+<meta name="theme-color" content="#F4F0E6">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="styles.css">
+<script>
+  (function () {
+    var t = null; try { t = localStorage.getItem("edition"); } catch (e) {}
+    if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "night" : "day";
+    document.documentElement.dataset.theme = t;
+  })();
+</script>
+</head>
+<body>
+<div id="chrome-top"></div>
+
+<main class="wrap">
+  <section style="margin-top:22px">
+    <p class="kicker">Tribunales · CGPJ · Transparency International</p>
+    <h1 style="font-size:clamp(1.85rem,3vw,2.65rem)">Justicia, condenas y percepción de corrupción</h1>
+    <p class="sub">Registro neutral de las principales macrocausas político-judiciales en España desde el año 2000, distinguiendo con rigor entre sentencias firmes, resoluciones revisadas y procesos en instrucción.</p>
+    <div class="method-banner" id="justice-method"></div>
+  </section>
+
+  <section class="charts" aria-label="Indicadores judiciales y percepción">
+    <figure class="chart" id="cpi-chart">
+      <figcaption><p class="label">Transparency International (2012–2025)</p><h2>Índice de Percepción de la Corrupción en España</h2><p class="sub">Puntuación de 0 (muy corrupto) a 100 (muy limpio).</p></figcaption>
+      <div class="plot"></div>
+      <p class="annot" id="cpi-annot">En 2025 España cayó a 55 puntos (puesto 49 de 182 países), su mínimo desde 2012.</p>
+    </figure>
+    <figure class="chart paired-right" id="cases-donut">
+      <figcaption><p class="label">Balance del fichero</p><h2>Estado procesal de las macrocausas</h2><p class="sub">Distribución de las causas documentadas según fase judicial.</p></figcaption>
+      <div class="plot"></div>
+      <p class="annot">Solo las causas con «Sentencia firme» han agotado los recursos ordinarios ante el Tribunal Supremo.</p>
+    </figure>
+  </section>
+
+  <section class="chart-wide" aria-labelledby="party-cases-title">
+    <div class="charts" style="border-top:0;padding-top:0;margin-top:0">
+      <figure class="chart" id="cases-by-party">
+        <figcaption><p class="label">Desglose por ámbito político</p><h2 id="party-cases-title">Macrocausas registradas según formación</h2></figcaption>
+        <div class="plot" style="margin-top:8px"></div>
+        <p class="annot">La selección recoge los procesos estatales de mayor impacto desde 2000; no sustituye a la estadística agregada del CGPJ.</p>
+      </figure>
+      <figure class="chart paired-right" id="prison-donut">
+        <figcaption><p class="label">Penas privativas de libertad</p><h2>Causas con ingreso en prisión acreditado</h2></figcaption>
+        <div class="plot" style="margin-top:8px"></div>
+        <p class="annot">Incluye penas firmes ejecutadas y prisiones preventivas relevantes documentadas en sentencia.</p>
+      </figure>
+    </div>
+  </section>
+
+  <section class="list" aria-labelledby="cases-title">
+    <h2 class="section-title" id="cases-title">Fichero de macrocausas (2000–2026)</h2>
+    <div class="filters">
+      <label>Formación / ámbito <select id="j-party"><option value="">Todas</option></select></label>
+      <label>Estado judicial <select id="j-status"><option value="">Todos</option></select></label>
+      <label class="grow">Buscar caso o implicado <input id="j-q" type="search" placeholder="Gürtel, ERE, Palau, Bárcenas…"></label>
+    </div>
+    <p class="count" id="j-count"></p>
+    <div class="cases-grid" id="cases-grid"></div>
+  </section>
+</main>
+
+<div id="chrome-footer"></div>
+<script src="js/core.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/page-justice.js"></script>
+</body>
+</html>

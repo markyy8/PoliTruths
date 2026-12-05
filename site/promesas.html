@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Archivo de Promesas · Dicho vs. Hecho</title>
+<meta name="description" content="Archivo completo y gráficos de cumplimiento de promesas de los Gobiernos de España (2000–2026) contrastadas con el BOE.">
+<meta name="theme-color" content="#F4F0E6">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="styles.css">
+<script>
+  (function () {
+    var t = null; try { t = localStorage.getItem("edition"); } catch (e) {}
+    if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "night" : "day";
+    document.documentElement.dataset.theme = t;
+  })();
+</script>
+</head>
+<body>
+<div id="chrome-top"></div>
+<nav class="govs wrap" id="govs" aria-label="Elegir Gobierno"></nav>
+
+<main class="wrap">
+  <section style="margin-top:22px">
+    <p class="kicker" id="p-kicker">Archivo verificado (2000–2026)</p>
+    <h1 id="p-title" style="font-size:clamp(1.85rem,3vw,2.65rem)">Promesas y grado de cumplimiento</h1>
+    <p class="sub" id="p-sub">Cada compromiso incluye su cita original y el enlace al BOE o fuente documental que acredita el resultado.</p>
+  </section>
+
+  <section class="charts" aria-label="Gráficos analíticos de promesas">
+    <figure class="chart" id="donut-fig">
+      <figcaption><p class="label">Distribución</p><h2>Balance por estado</h2><p class="sub">Proporción del mandato seleccionado.</p></figcaption>
+      <div class="plot"></div>
+      <p class="annot"></p>
+    </figure>
+    <figure class="chart paired-right" id="gov-compare">
+      <figcaption><p class="label">Histórico 2000–2026</p><h2>Tasa cumplida por legislatura</h2><p class="sub">Porcentaje de promesas cumplidas sobre evaluables en este archivo.</p></figcaption>
+      <div class="plot"></div>
+      <p class="annot">Muestra de promesas destacadas por legislatura; en Sánchez III incluye también detección automática.</p>
+    </figure>
+    <figure class="chart" id="by-area">
+      <figcaption><p class="label">Radiografía por tema</p><h2>Qué parte de cada tema se ha cumplido</h2><p class="sub">Ordenadas por tasa de cumplimiento.</p></figcaption>
+      <div class="plot"></div>
+      <p class="annot"></p>
+      <details><summary>Ver como tabla</summary><div class="table"></div></details>
+    </figure>
+    <figure class="chart paired-right" id="over-time">
+      <figcaption><p class="label">Ritmo</p><h2>Prometidas frente a cumplidas</h2><p class="sub">Evolución acumulada mes a mes.</p></figcaption>
+      <div class="plot"></div>
+      <p class="annot">La línea vertical discontinua marca el inicio del rastreo automático cada 3h (nov 2026).</p>
+      <details><summary>Ver como tabla</summary><div class="table"></div></details>
+    </figure>
+  </section>
+
+  <section class="list" aria-labelledby="list-title">
+    <h2 class="section-title" id="list-title">Archivo completo</h2>
+    <div class="seg-row" id="quick-status" role="group" aria-label="Filtro rápido por estado"></div>
+    <div class="filters">
+      <label>Tema <select id="f-area"><option value="">Todos</option></select></label>
+      <label>Estado <select id="f-status"><option value="">Todos</option></select></label>
+      <label>Origen <select id="f-origin">
+        <option value="">Todos</option>
+        <option value="curated">Curadas / hemeroteca</option>
+        <option value="auto">Automáticas (La Moncloa)</option>
+      </select></label>
+      <label class="grow">Buscar <input id="f-q" type="search" placeholder="vivienda, pensiones, ley…"></label>
+    </div>
+    <p class="count" id="count"></p>
+    <ol class="promises" id="promises"></ol>
+    <button class="more" id="more" type="button" hidden>Mostrar más</button>
+  </section>
+</main>
+
+<div id="chrome-footer"></div>
+<script src="js/core.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/page-promises.js"></script>
+</body>
+</html>

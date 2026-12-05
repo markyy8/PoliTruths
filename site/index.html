@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dicho vs. Hecho · ¿Cumple el Gobierno lo que promete?</title>
-<meta name="description" content="Compara lo que promete el Gobierno de España con lo que de verdad cumple, con pruebas oficiales.">
+<meta name="description" content="Compara lo que prometen los Gobiernos de España desde el año 2000 con lo que publican en el BOE, con economía, elecciones y sentencias judiciales.">
 <link rel="canonical" href="https://dichovshecho.markyy.dev/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://dichovshecho.markyy.dev/">
 <meta property="og:title" content="Dicho vs. Hecho · ¿Cumple el Gobierno lo que promete?">
-<meta property="og:description" content="Promesas del Gobierno de España frente a lo que se publica en el BOE, con la prueba a un clic.">
+<meta property="og:description" content="Promesas de los Gobiernos de España frente al BOE, economía 2000–2026, elecciones y causas judiciales.">
 <meta property="og:image" content="https://dichovshecho.markyy.dev/assets/og.jpg">
 <meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
@@ -21,7 +21,6 @@
 <link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="styles.css">
 <script>
-  // Pick the edition before first paint, so the page never flashes the wrong one.
   (function () {
     var t = null; try { t = localStorage.getItem("edition"); } catch (e) {}
     if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "night" : "day";
@@ -30,45 +29,7 @@
 </script>
 </head>
 <body>
-<!-- Shared SVG definitions: status patterns (colour is never the only cue) and the rubber-stamp ink effect. -->
-<svg class="defs" aria-hidden="true" focusable="false">
-  <defs>
-    <pattern id="pat-achieved" width="6" height="6" patternUnits="userSpaceOnUse">
-      <rect width="6" height="6" fill="var(--c-achieved)"/>
-    </pattern>
-    <pattern id="pat-partial" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <rect width="6" height="6" fill="var(--c-partial)"/><line x1="0" y1="0" x2="0" y2="6" stroke="var(--pat-line)" stroke-width="2.2"/>
-    </pattern>
-    <pattern id="pat-in_progress" width="5" height="5" patternUnits="userSpaceOnUse">
-      <rect width="5" height="5" fill="var(--c-in_progress)"/><circle cx="2.5" cy="2.5" r="1.1" fill="var(--pat-line)"/>
-    </pattern>
-    <pattern id="pat-not_achieved" width="6" height="6" patternUnits="userSpaceOnUse">
-      <rect width="6" height="6" fill="var(--c-not_achieved)"/><path d="M0 0L6 6M6 0L0 6" stroke="var(--pat-line)" stroke-width="1.1"/>
-    </pattern>
-    <pattern id="pat-pending" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
-      <rect width="6" height="6" fill="var(--paper-elevated)"/><line x1="0" y1="0" x2="0" y2="6" stroke="var(--c-pending)" stroke-width="1"/>
-    </pattern>
-    <filter id="ink" x="-5%" y="-5%" width="110%" height="110%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4" result="n"/>
-      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.4" result="d"/>
-      <feTurbulence type="fractalNoise" baseFrequency="0.35" numOctaves="1" seed="9" result="m"/>
-      <feColorMatrix in="m" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.4 2.05" result="holes"/>
-      <feComposite in="d" in2="holes" operator="in"/>
-    </filter>
-  </defs>
-</svg>
-
-<div class="utility wrap">
-  <span id="today"></span>
-  <span id="updated"></span>
-  <button type="button" id="edition" class="edition"></button>
-</div>
-
-<header class="masthead wrap">
-  <a class="mast" href="./">Dicho <span>vs.</span> Hecho</a>
-  <p class="dateline"><span>Edición España</span><span>¿Cumple el Gobierno lo que promete?</span><span>Actualizado cada 3 horas</span></p>
-</header>
-
+<div id="chrome-top"></div>
 <nav class="govs wrap" id="govs" aria-label="Elegir Gobierno"></nav>
 
 <main class="wrap">
@@ -78,7 +39,7 @@
         <div>
           <p class="kicker" id="kicker"></p>
           <h1 id="headline">¿Cumple el Gobierno lo que promete?</h1>
-          <p class="deck" id="deck">Recogemos las promesas públicas del Gobierno de España y las comparamos con lo que se publica en el Boletín Oficial del Estado (BOE). Cada estado enlaza a su prueba.</p>
+          <p class="deck" id="deck">Comparamos las promesas públicas de los Gobiernos de España desde 2000 con las leyes del BOE. Cada estado enlaza a su prueba.</p>
         </div>
         <img class="art hero" src="assets/hero.webp" width="881" height="584" alt="" fetchpriority="high">
       </div>
@@ -88,92 +49,72 @@
         <div class="legend"></div>
         <p class="annot" id="waffle-note"></p>
       </figure>
+      <div class="hero-digest">
+        <div id="hero-donut"></div>
+        <aside class="hero-dispatch" id="hero-dispatch" hidden></aside>
+      </div>
     </article>
 
     <aside class="rail" id="economy" aria-labelledby="eco-title">
-      <p class="label">La economía</p>
+      <p class="label">La economía en 5 claves</p>
       <h2 id="eco-title">Al llegar y ahora</h2>
       <p class="sub" id="eco-sub"></p>
       <div class="dumbbells" id="eco-grid"></div>
-      <p class="annot">○ al llegar · ● último dato · línea gris: mínimo y máximo durante el mandato.</p>
-      <p class="footnote">La economía no depende solo del Gobierno: también influyen la economía mundial, Europa, las comunidades autónomas y las empresas.</p>
+      <p class="annot">○ al llegar · ● último dato · línea gris: mínimo y máximo del mandato.</p>
+      <div class="rail-cta">
+        <span class="footnote" style="margin:0">La economía también depende de Europa y del ciclo global.</span>
+        <a class="section-link" id="eco-more-link" href="economia.html">Los 9 indicadores (2000–2026) →</a>
+      </div>
     </aside>
   </section>
 
   <section class="featured" aria-labelledby="feat-title">
     <div class="featured-main">
-      <h2 class="section-title" id="feat-title">Lo dicho y lo hecho</h2>
+      <div class="section-head">
+        <h2 class="section-title" id="feat-title">Lo dicho y lo hecho</h2>
+        <a class="section-link" id="all-promises-link" href="promesas.html">Ver archivo y gráficos →</a>
+      </div>
       <div class="cards" id="featured"></div>
     </div>
     <aside class="wire">
       <p class="label">Teletipo</p>
       <h2>Últimas promesas recogidas</h2>
       <ol id="wire"></ol>
+      <p style="margin:12px 0 0"><a class="section-link" href="cronica.html">Leer crónica y contexto →</a></p>
     </aside>
   </section>
 
   <section class="topics" aria-labelledby="topics-title">
-    <h2 class="section-title" id="topics-title">Por temas</h2>
+    <div class="section-head">
+      <h2 class="section-title" id="topics-title">Por temas</h2>
+      <a class="section-link" href="promesas.html">Explorar por área →</a>
+    </div>
     <div class="topic-strip" id="topics"></div>
   </section>
 
-  <section class="charts">
-    <figure class="chart" id="by-area">
-      <figcaption><p class="label">Radiografía por tema</p><h2>Qué parte de cada tema se ha cumplido</h2><p class="sub">Promesas de cada área según su estado, en porcentaje. Ordenadas por cumplimiento.</p></figcaption>
-      <div class="plot"></div>
-      <p class="annot"></p>
-      <details><summary>Ver como tabla</summary><div class="table"></div></details>
-    </figure>
-    <figure class="chart" id="over-time">
-      <figcaption><p class="label">Ritmo</p><h2>Prometidas frente a cumplidas</h2><p class="sub">Promesas acumuladas por mes.</p></figcaption>
-      <div class="plot"></div>
-      <details><summary>Ver como tabla</summary><div class="table"></div></details>
-    </figure>
+  <section aria-labelledby="ed-title">
+    <div class="ed-grid" id="edition-directory"></div>
   </section>
 
-  <section class="multiples" id="multiples" aria-labelledby="mult-title">
-    <p class="label">Hemeroteca económica</p>
-    <h2 class="section-title" id="mult-title">Nueve indicadores, trimestre a trimestre</h2>
-    <p class="sub" id="mult-sub"></p>
-    <div class="mult-grid"></div>
-  </section>
-
-  <section class="list" aria-labelledby="list-title">
-    <h2 class="section-title" id="list-title">Archivo: todas las promesas</h2>
-    <div class="filters">
-      <label>Tema <select id="f-area"><option value="">Todos</option></select></label>
-      <label>Estado <select id="f-status"><option value="">Todos</option></select></label>
-      <label class="grow">Buscar <input id="f-q" type="search" placeholder="vivienda, pensiones, ley…"></label>
-    </div>
-    <p class="count" id="count"></p>
-    <ol class="promises" id="promises"></ol>
-    <button class="more" id="more" type="button" hidden>Mostrar más</button>
-  </section>
+  <div class="ornament-rule" aria-hidden="true"><span>⁂</span></div>
 
   <section class="how" id="como-funciona" aria-labelledby="how-title">
     <h2 class="section-title" id="how-title">Nota metodológica</h2>
     <div class="how-cols">
-      <p><strong>Promesas.</strong> Cada pocas horas leemos las notas de prensa y discursos de La Moncloa y las referencias del Consejo de Ministros. Guardamos dos tipos de promesa: las <em>leyes</em> que el Gobierno aprueba como anteproyecto o proyecto (se compromete a sacarlas adelante) y los <em>anuncios</em> de acciones futuras («aprobaremos», «el Gobierno destinará…»).</p>
-      <p><strong>Tema y fecha.</strong> Cada promesa se etiqueta por tema y guarda cuándo, dónde y quién la hizo, con enlace a la fuente original.</p>
-      <p><strong>Resultado.</strong> Buscamos en el BOE la ley o el decreto que la cumple.
-        <span class="chip st-achieved"><i aria-hidden="true">✓</i>Cumplida</span> si se ha publicado;
-        <span class="chip st-partial"><i aria-hidden="true">◐</i>Parcial</span> si se cumplió solo en parte (por ejemplo, 19 semanas de permiso en vez de 20);
-        <span class="chip st-in_progress"><i aria-hidden="true">◷</i>En curso</span> si todavía no;
-        <span class="chip st-not_achieved"><i aria-hidden="true">✕</i>No cumplida</span> si el Gobierno terminó su mandato o venció el plazo anunciado sin pruebas.</p>
-      <p><strong>Promesas destacadas.</strong> Además, añadimos a mano las promesas más comentadas (discurso de investidura, acuerdo de coalición), citando el texto original y las noticias o normas que muestran qué pasó.</p>
-      <p><strong>Revisión.</strong> La detección es automática y puede equivocarse. <em>«Estado automático»</em>: lo asignó el sistema. <em>«Con fuentes · sin revisar»</em>: se basa en las fuentes enlazadas, pero aún no lo ha validado un editor. <em>«Revisada»</em>: comprobada por una persona.</p>
-      <p class="coverage" id="coverage"></p>
+      <p class="dropcap"><strong>Promesas.</strong> Cada tres horas leemos comunicados de La Moncloa y acuerdos del Consejo de Ministros, y añadimos promesas históricas de investidura desde el año 2000.</p>
+      <p><strong>Verificación.</strong> Buscamos la ley o decreto en el BOE.
+        <span class="chip st-achieved"><i aria-hidden="true">✓</i>Cumplida</span> si se publicó;
+        <span class="chip st-partial"><i aria-hidden="true">◐</i>Parcial</span> si fue incompleta;
+        <span class="chip st-in_progress"><i aria-hidden="true">◷</i>En curso</span> si sigue abierta;
+        <span class="chip st-not_achieved"><i aria-hidden="true">✕</i>No cumplida</span> si terminó el mandato o venció el plazo.</p>
+      <p><strong>Transparencia.</strong> Indicamos si el estado es <em>automático</em>, <em>con fuentes · sin revisar</em> o <em>revisado</em>. <span class="coverage" id="coverage"></span></p>
     </div>
   </section>
 </main>
 
-<footer class="colophon wrap">
-  <p class="mast-small">Dicho vs. Hecho</p>
-  <p>Fuentes: <a href="https://www.lamoncloa.gob.es">La Moncloa</a> y <a href="https://www.boe.es/datosabiertos/">datos abiertos del BOE</a>. Datos económicos: <a href="https://www.ine.es">INE</a> y <a href="https://ec.europa.eu/eurostat">Eurostat</a>. Proyecto independiente, sin afiliación con el Gobierno de España ni con ningún partido.</p>
-  <p>¿Has visto un error o falta una promesa? <a href="https://github.com/markyy8/PoliTruths/issues/new/choose">Avísanos</a> · <a href="https://github.com/markyy8/PoliTruths">Código y datos abiertos</a> · Datos <a href="https://github.com/markyy8/PoliTruths/blob/main/data/LICENSE.md">CC BY 4.0</a></p>
-</footer>
-
-<div class="tip" id="tip" role="tooltip" hidden></div>
-<script src="app.js"></script>
+<div id="chrome-footer"></div>
+<script src="js/core.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/page-home.js"></script>
 </body>
 </html>

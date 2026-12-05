@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partidos y Elecciones (2000–2026) · Dicho vs. Hecho</title>
+<meta name="description" content="Resultados de todas las elecciones generales en España desde 2000 hasta el 29-N, hemiciclo de 350 escaños, participación y comparativa entre partidos.">
+<meta name="theme-color" content="#F4F0E6">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="styles.css">
+<script>
+  (function () {
+    var t = null; try { t = localStorage.getItem("edition"); } catch (e) {}
+    if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "night" : "day";
+    document.documentElement.dataset.theme = t;
+  })();
+</script>
+</head>
+<body>
+<div id="chrome-top"></div>
+
+<main class="wrap">
+  <section style="margin-top:22px">
+    <p class="kicker">Ministerio del Interior · Cortes Generales (2000–2026)</p>
+    <h1 style="font-size:clamp(1.85rem,3vw,2.65rem)">Elecciones, escaños y balance de partidos</h1>
+    <p class="sub">Reparto de los 350 escaños del Congreso en las diez convocatorias generales desde el año 2000 hasta el escrutinio provisional del 29 de noviembre de 2026.</p>
+  </section>
+
+  <section class="chart-wide" aria-labelledby="hemi-title">
+    <p class="label" id="elec-leg">Legislatura</p>
+    <h2 id="hemi-title">Congreso de los Diputados</h2>
+    <div class="seg-row" id="elec-tabs" role="group" aria-label="Elegir convocatoria electoral"></div>
+    <div id="hemicycle-box"></div>
+  </section>
+
+  <section class="charts" aria-label="Evolución electoral 2000-2026">
+    <figure class="chart" id="seats-trend">
+      <figcaption><p class="label">Trayectoria de escaños</p><h2>PP, PSOE, Vox y espacio a la izquierda</h2><p class="sub">Evolución en el Congreso entre 2000 y 2026.</p></figcaption>
+      <div class="plot"></div>
+      <p class="annot">El bipartidismo pasó de sumar 323 escaños en 2008 (92%) a 248 en 2026 (71%).</p>
+    </figure>
+    <figure class="chart paired-right" id="turnout-chart">
+      <figcaption><p class="label">Participación y fragmentación</p><h2>Porcentaje de participación electoral</h2><p class="sub">Total de votantes sobre censo en cada cita.</p></figcaption>
+      <div class="plot"></div>
+      <p class="annot">El 29-N (79,52%) registró la mayor participación desde las generales de 1982.</p>
+    </figure>
+  </section>
+
+  <section class="chart-wide" aria-labelledby="comp-title">
+    <h2 class="section-title" id="comp-title" style="border-top:0;box-shadow:none;padding-top:0">Comparativa histórica entre partidos y gobiernos</h2>
+    <div class="charts" style="border-top:0;padding-top:0;margin-top:6px">
+      <figure class="chart" id="party-promises">
+        <figcaption><p class="label">Promesas destacadas en este archivo</p><h2>Porcentaje cumplido según partido en el Gobierno</h2></figcaption>
+        <div class="plot" style="margin-top:8px"></div>
+        <p class="annot">Agrupación de promesas evaluables registradas entre 2000 y 2026.</p>
+      </figure>
+      <figure class="chart paired-right" id="bipartisan-donut">
+        <figcaption><p class="label">Composición actual (29-N)</p><h2>Peso de los bloques en el nuevo Congreso</h2></figcaption>
+        <div class="plot" style="margin-top:8px"></div>
+        <p class="annot">Mayoría absoluta fijada en 176 escaños sobre 350.</p>
+      </figure>
+    </div>
+    <div class="table-scroll" style="max-height:none;margin-top:20px" id="party-table-box"></div>
+  </section>
+</main>
+
+<div id="chrome-footer"></div>
+<script src="js/core.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/page-parties.js"></script>
+</body>
+</html>

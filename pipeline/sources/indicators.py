@@ -11,7 +11,15 @@ from ..util import fetch, strip_html
 
 INE = "https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/{code}?nult={n}"
 EUROSTAT = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/{q}&lang=EN"
-SINCE = "2005"
+SINCE = "2000"
+
+# Official BOE minimum wage (14 pagas, €/mes) for 2000–2018 before the 2019+ BOE XML backfill.
+HISTORICAL_SMI = {
+    "2000": 424.8, "2001": 433.45, "2002": 442.2, "2003": 451.2, "2004": 490.8,
+    "2005": 513.0, "2006": 540.9, "2007": 570.6, "2008": 600.0, "2009": 624.0,
+    "2010": 633.3, "2011": 641.4, "2012": 641.4, "2013": 645.3, "2014": 645.3,
+    "2015": 648.6, "2016": 655.2, "2017": 707.7, "2018": 735.9,
+}
 
 INDICATORS = {
     "pib": {
@@ -134,7 +142,8 @@ def collect(boe_items, previous):
     run("ipc", ipc)
 
     def smi():
-        known = {k: v for k, v in previous.get("smi", [])}
+        known = {**HISTORICAL_SMI}
+        known.update({k: v for k, v in previous.get("smi", [])})
         known.update(smi_from_boe(boe_items))
         return known
     run("smi", smi)

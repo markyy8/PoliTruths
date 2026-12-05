@@ -13,12 +13,13 @@ _PATTERNS = {
 _MINISTRY = [
     ("hacienda", "economia"), ("economia", "economia"), ("trabajo", "economia"),
     ("industria", "economia"), ("agricultura", "economia"), ("seguridad social", "social"),
-    ("sanidad", "social"), ("educacion", "social"), ("igualdad", "social"),
+    ("sanidad", "sanidad"), ("educacion", "educacion"), ("universidades", "educacion"),
+    ("ciencia", "educacion"), ("igualdad", "social"),
     ("vivienda", "social"), ("derechos sociales", "social"), ("juventud", "social"),
-    ("cultura", "social"), ("ciencia", "social"), ("inclusion", "social"),
+    ("cultura", "social"), ("inclusion", "social"),
     ("transicion ecologica", "medioambiente"), ("transporte", "infraestructuras"),
     ("transformacion digital", "infraestructuras"), ("justicia", "instituciones"),
-    ("interior", "instituciones"), ("defensa", "instituciones"), ("presidencia", "instituciones"),
+    ("interior", "seguridad"), ("defensa", "seguridad"), ("presidencia", "instituciones"),
     ("politica territorial", "instituciones"), ("exteriores", "exterior"),
 ]
 
