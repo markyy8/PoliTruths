@@ -43,7 +43,7 @@ away.
 | Collection | `pipeline/sources/` | La Moncloa, BOE, INE, Eurostat. Python standard library only. |
 | Extraction | `pipeline/extract.py` | **Bills** (a draft law the Government approves) and **pledges** ("aprobaremos…", "vamos a construir…"). |
 | Matching | `pipeline/match.py` | A later BOE law matching a bill marks it *achieved*; a government leaving office or a passed deadline marks it *not achieved*. |
-| Site | `site/` | Plain HTML/CSS/JS, hand-made SVG charts, light and dark mode, no build step. |
+| Site | `site/` | Plain HTML/CSS/JS styled as a broadsheet newspaper: waffle, dumbbell, stacked-bar and small-multiple charts drawn as hand-made SVG from the live data; day and night editions; self-hosted fonts; no build step. Design notes in [`docs/guia-diseno.md`](docs/guia-diseno.md). |
 | Schedule | `.github/workflows/update.yml` | Collect → test → commit data → deploy. Running cost: 0 €. |
 | Trigger | `scheduler/` | A Cloudflare Worker whose Cron Trigger starts the workflow every 3 hours, because GitHub's own cron often skips runs. Free plan. |
 
@@ -119,6 +119,7 @@ who reviews every change before it goes live.
 - **Data:** [CC BY 4.0](data/LICENSE.md). Free to reuse with credit:
   *Dicho vs. Hecho — Marc Carrillos Estévez, https://dichovshecho.markyy.dev/*
 
-Built with the help of AI coding tools (Claude Code); the idea, sources and
+Built with the help of AI tools (Claude Code for the code; Gemini for the engravings and the
+design guide); the idea, sources and
 editorial choices are the author's. Independent project, not affiliated with the
 Spanish Government or any political party.
