@@ -598,5 +598,18 @@
   ],
   "feed": "Presidente: noticias destacadas",
   "body": ""
+ },
+ "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261215-referencia-rueda-de-prensa-ministros.aspx": {
+  "guid": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261215-referencia-rueda-de-prensa-ministros.aspx",
+  "title": "Referencia del Consejo de Ministros",
+  "link": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261215-referencia-rueda-de-prensa-ministros.aspx",
+  "text": "",
+  "place": "La Moncloa",
+  "date": "2026-12-15",
+  "categories": [
+   "Consejo de Ministros",
+   "Referencias"
+  ],
+  "feed": "Consejo de Ministros: referencias"
  }
 }
